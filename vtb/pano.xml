@@ -1,742 +1,455 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tour appversion="6.1.6" apprev="17950" start="node26">
+<tour appversion="6.1.14" start="node25" apprev="18105">
   <panorama id="node18" hideabout="1">
-    <input levelingpitch="0" height="3000" levelingroll="0" overlap="1" levelbias="0.400" leveltileurl="tiles/node18/cf_%c/l_%l/c_%x/tile_%y.jpg" leveltilesize="510" width="3000" levelbiashidpi="1.000">
-      <level height="3000" predecode="0" preload="0" width="3000"/>
-      <level height="1500" predecode="0" preload="0" width="1500"/>
-      <level height="750" predecode="0" preload="0" width="750"/>
-      <level height="375" predecode="1" preload="1" width="375"/>
-      <preview strip="1" color="0x808080"/>
+    <input tile1url="images/08-ПРИВОЗ МОЛОКА Panorama_o_1.jpg" prev0url="images/08-ПРИВОЗ МОЛОКА Panorama_o_preview_0.jpg" tile0url="images/08-ПРИВОЗ МОЛОКА Panorama_o_0.jpg" levelingroll="0" prev3url="images/08-ПРИВОЗ МОЛОКА Panorama_o_preview_3.jpg" tilescale="1.033333" tile2url="images/08-ПРИВОЗ МОЛОКА Panorama_o_2.jpg" prev1url="images/08-ПРИВОЗ МОЛОКА Panorama_o_preview_1.jpg" prev4url="images/08-ПРИВОЗ МОЛОКА Panorama_o_preview_4.jpg" prev5url="images/08-ПРИВОЗ МОЛОКА Panorama_o_preview_5.jpg" tile3url="images/08-ПРИВОЗ МОЛОКА Panorama_o_3.jpg" tilesize="300" levelingpitch="0" tile4url="images/08-ПРИВОЗ МОЛОКА Panorama_o_4.jpg" prev2url="images/08-ПРИВОЗ МОЛОКА Panorama_o_preview_2.jpg" tile5url="images/08-ПРИВОЗ МОЛОКА Panorama_o_5.jpg">
+      <preview color="0x808080"/>
     </input>
     <view pannorth="0" fovmode="0">
-      <start projection="4" fov="92.8406" pan="82.1214" tilt="-2.77166"/>
-      <flyin projection="9" fov="170" pan="0" tilt="-90"/>
-      <min fov="5" pan="0" tilt="-64.1"/>
-      <max scaletofit="1" fov="120" fovfisheye="360" pan="360" tilt="90" fovstereographic="270"/>
+      <start fov="92.8406" projection="4" tilt="-2.77166" pan="82.1214"/>
+      <flyin fov="170" projection="9" tilt="-90" pan="0"/>
+      <min fov="5" tilt="-64.1" pan="0"/>
+      <max fovfisheye="360" fov="120" tilt="90" pan="360" scaletofit="1" fovstereographic="270"/>
     </view>
-    <userdata longitude="" customnodeid="" description="Заводской двор, Агрохолдинг &quot;Белозорие&quot; – первый агрохолдинг Архангельской области. 163002, Архангельск,&#xa;ул. Октябрят, д. 42" info="" author="" nodeid="node18" copyright="" source="q" tags="====Агрохолдинг Белозорие" heading="0" title="Заводской двор" comment="" datetime="" latitude=""/>
-    <hotspots height="0" wordwrap="1" width="330">
-      <label enabled="1" height="0" bordercolor="0xaaff7f" borderradius="5" backgroundalpha="1" background="1" wordwrap="1" textcolor="0xffffff" border="1" textalpha="1" backgroundcolor="0x005500" width="330" borderalpha="1"/>
-      <polystyle mode="1" bordercolor="0x00aa00" backgroundalpha="0.0862745" handcursor="1" backgroundcolor="0x00aa00" borderalpha="1"/>
-      <hotspot description="" target="-80.6/-0.2/70.0" url="{node19}" id="Point01" title="Молокоприемное&lt;br>отделение" pan="28.24" skinid="2" tilt="5.31"/>
-      <hotspot description="" target="30.0/0.6/83.7" url="{node26}" id="Point02" title="Назад, на ферму в Вельск&lt;br> с. Благовещенское" pan="175.47" skinid="2" tilt="4.55"/>
-      <hotspot description="" target="-76.1/-0.4/106.3" url="{node44}" id="Point04" title="Котельная" pan="-298.68" skinid="2" tilt="3.92"/>
+    <userdata heading="0" author="" comment="" source="q" description="Заводской двор, Агрохолдинг &quot;Белозорие&quot; – первый агрохолдинг Архангельской области. 163002, Архангельск,&#xa;ул. Октябрят, д. 42" datetime="" tags="====Агрохолдинг Белозорие" latitude="" title="Заводской двор" info="" copyright="" nodeid="node18" customnodeid="" longitude=""/>
+    <hotspots wordwrap="1" height="0" width="330">
+      <label bordercolor="0xaaff7f" backgroundcolor="0x005500" borderalpha="1" wordwrap="1" background="1" enabled="1" backgroundalpha="1" height="0" borderradius="5" width="330" textcolor="0xffffff" border="1" textalpha="1"/>
+      <polystyle bordercolor="0x00aa00" backgroundcolor="0x00aa00" borderalpha="1" backgroundalpha="0.0862745" mode="1" handcursor="1"/>
+      <hotspot id="Point01" description="" url="{node19}" tilt="5.31" title="Молокоприемное&lt;br>отделение" pan="28.24" skinid="2" target="-80.6/-0.2/70.0"/>
+      <hotspot id="Point02" description="" url="{node26}" tilt="4.55" title="Назад, на ферму в Вельск&lt;br> с. Благовещенское" pan="175.47" skinid="2" target="30.0/0.6/83.7"/>
     </hotspots>
     <media/>
-    <transition enabled="0" type="crossdissolve" softedge="0" zoomfov="20" zoomoutpause="1" zoomin="0" blendcolor="0x000000" zoomspeed="2" zoomout="0" blendtime="1"/>
-    <autorotate enabled="1" useanimation="0" nodefilter="" nodedelay="0.00" noderandom="1" returntohorizon="0.000" speed="0.020" delay="7.00" startloaded="0"/>
-    <animation syncanimationwithvideo="0" animsequence="Animation01" useinautorotation="0"/>
-    <control invertwheel="0" rubberband="0" lockedkeyboardzoom="0" contextprojections="0" speedwheel="1" invertcontrol="1" sensitivity="8" simulatemass="1" lockedmouse="0" lockedwheel="0" dblclickfullscreen="0" hideabout="1" lockedkeyboard="0" contextfullscreen="1"/>
+    <transition zoomout="0" type="crossdissolve" softedge="0" zoomafterinfov="90" zoomspeed="2" zoomoutpause="1" enabled="0" blendcolor="0x000000" blendtime="1" zoomfov="20" zoomafteroutfov="20" zoomin="0"/>
+    <autorotate useanimation="0" nodedelay="4.00" noderandom="0" speed="0.020" startloaded="0" enabled="1" delay="4.00" returntohorizon="0.000" nodefilter=""/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01"/>
+    <control sensitivity="8" rubberband="0" invertcontrol="1" contextfullscreen="1" lockedwheel="0" speedwheel="1" contextvr="1" lockedkeyboardzoom="0" invertwheel="0" dblclickfullscreen="0" contextprojections="0" simulatemass="1" lockedmouse="0" lockedkeyboard="0" hideabout="1"/>
   </panorama>
   <panorama id="node19" hideabout="1">
-    <input levelingpitch="0" height="3000" levelingroll="0" overlap="1" levelbias="0.400" leveltileurl="tiles/node19/cf_%c/l_%l/c_%x/tile_%y.jpg" leveltilesize="510" width="3000" levelbiashidpi="1.000">
-      <level height="3000" predecode="0" preload="0" width="3000"/>
-      <level height="1500" predecode="0" preload="0" width="1500"/>
-      <level height="750" predecode="0" preload="0" width="750"/>
-      <level height="375" predecode="1" preload="1" width="375"/>
-      <preview strip="1" color="0x808080"/>
+    <input tile1url="images/06-СЛИВ-МОЛОКА-Panorama6_o_1.jpg" prev0url="images/06-СЛИВ-МОЛОКА-Panorama6_o_preview_0.jpg" tile0url="images/06-СЛИВ-МОЛОКА-Panorama6_o_0.jpg" levelingroll="0" prev3url="images/06-СЛИВ-МОЛОКА-Panorama6_o_preview_3.jpg" tilescale="1.033333" tile2url="images/06-СЛИВ-МОЛОКА-Panorama6_o_2.jpg" prev1url="images/06-СЛИВ-МОЛОКА-Panorama6_o_preview_1.jpg" prev4url="images/06-СЛИВ-МОЛОКА-Panorama6_o_preview_4.jpg" prev5url="images/06-СЛИВ-МОЛОКА-Panorama6_o_preview_5.jpg" tile3url="images/06-СЛИВ-МОЛОКА-Panorama6_o_3.jpg" tilesize="300" levelingpitch="0" tile4url="images/06-СЛИВ-МОЛОКА-Panorama6_o_4.jpg" prev2url="images/06-СЛИВ-МОЛОКА-Panorama6_o_preview_2.jpg" tile5url="images/06-СЛИВ-МОЛОКА-Panorama6_o_5.jpg">
+      <preview color="0x808080"/>
     </input>
     <view pannorth="0" fovmode="0">
-      <start projection="4" fov="92.8406" pan="-77.5817" tilt="0.737177"/>
-      <flyin projection="9" fov="170" pan="0" tilt="-90"/>
-      <min fov="5" pan="0" tilt="-67"/>
-      <max scaletofit="1" fov="120" fovfisheye="360" pan="360" tilt="90" fovstereographic="270"/>
+      <start fov="92.8406" projection="4" tilt="0.737177" pan="-77.5817"/>
+      <flyin fov="170" projection="9" tilt="-90" pan="0"/>
+      <min fov="5" tilt="-67" pan="0"/>
+      <max fovfisheye="360" fov="120" tilt="90" pan="360" scaletofit="1" fovstereographic="270"/>
     </view>
-    <userdata longitude="" customnodeid="" description="Молокоприемное отделение" info="" author="" nodeid="node19" copyright="" source="q" tags="====Агрохолдинг Белозорие" heading="0" title="Молокоприемное отделение" comment="" datetime="" latitude=""/>
-    <hotspots height="0" wordwrap="1" width="330">
-      <label enabled="1" height="0" bordercolor="0xaaff7f" borderradius="5" backgroundalpha="1" background="1" wordwrap="1" textcolor="0xffffff" border="1" textalpha="1" backgroundcolor="0x005500" width="330" borderalpha="1"/>
-      <polystyle mode="1" bordercolor="0x00aa00" backgroundalpha="0.0862745" handcursor="1" backgroundcolor="0x00aa00" borderalpha="1"/>
-      <hotspot description="" target="65.4168/-0.517686/70" url="{node18}" id="Point01" title="Назад, на улицу" pan="120.22" skinid="22" tilt="4.09"/>
-      <hotspot description="" target="-54.9/2.9/70.0" url="{node20}" id="Point02" title="СИП &lt;br>мойка" pan="66.33" skinid="22" tilt="-2.91"/>
-      <polyhotspot description="Дезинфицирующий раствор и вода для обработки инвентаря, предназначенного для отбора проб молока-сырья, поступившего с наших ферм " target="_blank" url="" id="Poly01" title="&lt;font size=&quot;4&quot;  >Дезинфицирующий раствор и вода для обработки инвентаря, предназначенного для отбора проб молока-сырья, поступившего с наших ферм. &lt;/font> ">
+    <userdata heading="0" author="" comment="" source="q" description="Молокоприемное отделение" datetime="" tags="====Агрохолдинг Белозорие" latitude="" title="Молокоприемное отделение" info="" copyright="" nodeid="node19" customnodeid="" longitude=""/>
+    <hotspots wordwrap="1" height="0" width="330">
+      <label bordercolor="0xaaff7f" backgroundcolor="0x005500" borderalpha="1" wordwrap="1" background="1" enabled="1" backgroundalpha="1" height="0" borderradius="5" width="330" textcolor="0xffffff" border="1" textalpha="1"/>
+      <polystyle bordercolor="0x00aa00" backgroundcolor="0x00aa00" borderalpha="1" backgroundalpha="0.0862745" mode="1" handcursor="1"/>
+      <hotspot id="Point01" description="" url="{node18}" tilt="4.09" title="Назад, на улицу" pan="120.22" skinid="22" target="65.4168/-0.517686/70"/>
+      <hotspot id="Point02" description="" url="{node20}" tilt="-2.91" title="СИП &lt;br>мойка" pan="66.33" skinid="22" target="-54.9/2.9/70.0"/>
+      <polyhotspot id="Poly01" description="Дезинфицирующий раствор и вода для обработки инвентаря, предназначенного для отбора проб молока-сырья, поступившего с наших ферм " url="" title="&lt;font size=&quot;4&quot;  >Дезинфицирующий раствор и вода для обработки инвентаря, предназначенного для отбора проб молока-сырья, поступившего с наших ферм. &lt;/font> " target="_blank">
         <polystring>-134.16/-12.1|-140.07/-10.74|-145.3/-11.35|-165.15/-13.1|-167.71/-20.13|-166.75/-39.75|-160.01/-43.05|-137.04/-39.97|-132.27/-37.75|-130.73/-25.31|-131.48/-13.91</polystring>
       </polyhotspot>
-      <polyhotspot description="&lt;font size=&quot;4&quot;  >Дезинфицирующий раствор и вода для обработки инвентаря, предназначенного для отбора проб молока-сырья, поступившего с наших ферм.&lt;/font> " target="_blank" url="" id="Poly02" title="&lt;font size=&quot;4&quot;  >Дезинфицирующий раствор и вода для обработки инвентаря, предназначенного для отбора проб молока-сырья, поступившего с наших ферм. &lt;/font> ">
+      <polyhotspot id="Poly02" description="&lt;font size=&quot;4&quot;  >Дезинфицирующий раствор и вода для обработки инвентаря, предназначенного для отбора проб молока-сырья, поступившего с наших ферм.&lt;/font> " url="" title="&lt;font size=&quot;4&quot;  >Дезинфицирующий раствор и вода для обработки инвентаря, предназначенного для отбора проб молока-сырья, поступившего с наших ферм. &lt;/font> " target="_blank">
         <polystring>-177.66/-15.29|-181.46/-9.79|-205.69/-9.43|-210.55/-11.27|-210.31/-32.42|-207.3/-37.19|-193.56/-42.92|-183.42/-44.33|-175.46/-40.37|-174.99/-19.95</polystring>
       </polyhotspot>
     </hotspots>
     <media/>
-    <transition enabled="0" type="crossdissolve" softedge="0" zoomfov="20" zoomoutpause="1" zoomin="0" blendcolor="0x000000" zoomspeed="2" zoomout="0" blendtime="1"/>
-    <autorotate enabled="1" useanimation="0" nodefilter="" nodedelay="0.00" noderandom="1" returntohorizon="0.000" speed="0.020" delay="7.00" startloaded="0"/>
-    <animation syncanimationwithvideo="0" animsequence="Animation01" useinautorotation="0"/>
-    <control invertwheel="0" rubberband="0" lockedkeyboardzoom="0" contextprojections="0" speedwheel="1" invertcontrol="1" sensitivity="8" simulatemass="1" lockedmouse="0" lockedwheel="0" dblclickfullscreen="0" hideabout="1" lockedkeyboard="0" contextfullscreen="1"/>
+    <transition zoomout="0" type="crossdissolve" softedge="0" zoomafterinfov="90" zoomspeed="2" zoomoutpause="1" enabled="0" blendcolor="0x000000" blendtime="1" zoomfov="20" zoomafteroutfov="20" zoomin="0"/>
+    <autorotate useanimation="0" nodedelay="4.00" noderandom="0" speed="0.020" startloaded="0" enabled="1" delay="4.00" returntohorizon="0.000" nodefilter=""/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01"/>
+    <control sensitivity="8" rubberband="0" invertcontrol="1" contextfullscreen="1" lockedwheel="0" speedwheel="1" contextvr="1" lockedkeyboardzoom="0" invertwheel="0" dblclickfullscreen="0" contextprojections="0" simulatemass="1" lockedmouse="0" lockedkeyboard="0" hideabout="1"/>
   </panorama>
   <panorama id="node20" hideabout="1">
-    <input levelingpitch="0" height="3000" levelingroll="0" overlap="1" levelbias="0.400" leveltileurl="tiles/node20/cf_%c/l_%l/c_%x/tile_%y.jpg" leveltilesize="510" width="3000" levelbiashidpi="1.000">
-      <level height="3000" predecode="0" preload="0" width="3000"/>
-      <level height="1500" predecode="0" preload="0" width="1500"/>
-      <level height="750" predecode="0" preload="0" width="750"/>
-      <level height="375" predecode="1" preload="1" width="375"/>
-      <preview strip="1" color="0x808080"/>
+    <input tile1url="images/07-ПРИЕМ-МОЛОКА_o_1.jpg" prev0url="images/07-ПРИЕМ-МОЛОКА_o_preview_0.jpg" tile0url="images/07-ПРИЕМ-МОЛОКА_o_0.jpg" levelingroll="0" prev3url="images/07-ПРИЕМ-МОЛОКА_o_preview_3.jpg" tilescale="1.033333" tile2url="images/07-ПРИЕМ-МОЛОКА_o_2.jpg" prev1url="images/07-ПРИЕМ-МОЛОКА_o_preview_1.jpg" prev4url="images/07-ПРИЕМ-МОЛОКА_o_preview_4.jpg" prev5url="images/07-ПРИЕМ-МОЛОКА_o_preview_5.jpg" tile3url="images/07-ПРИЕМ-МОЛОКА_o_3.jpg" tilesize="300" levelingpitch="0" tile4url="images/07-ПРИЕМ-МОЛОКА_o_4.jpg" prev2url="images/07-ПРИЕМ-МОЛОКА_o_preview_2.jpg" tile5url="images/07-ПРИЕМ-МОЛОКА_o_5.jpg">
+      <preview color="0x808080"/>
     </input>
     <view pannorth="0" fovmode="0">
-      <start projection="4" fov="92.8406" pan="-26.3226" tilt="0.92779"/>
-      <flyin projection="9" fov="170" pan="0" tilt="-90"/>
-      <min fov="5" pan="0" tilt="-65.7"/>
-      <max scaletofit="1" fov="120" fovfisheye="360" pan="360" tilt="90" fovstereographic="270"/>
+      <start fov="92.8406" projection="4" tilt="0.92779" pan="-26.3226"/>
+      <flyin fov="170" projection="9" tilt="-90" pan="0"/>
+      <min fov="5" tilt="-65.7" pan="0"/>
+      <max fovfisheye="360" fov="120" tilt="90" pan="360" scaletofit="1" fovstereographic="270"/>
     </view>
-    <userdata longitude="" customnodeid="" description="СИП мойка. Участок безразборной мойки оборудования.  СИП мойка полностью автоматизирована." info="" author="" nodeid="node20" copyright="" source="" tags="====Агрохолдинг Белозорие" heading="0" title="СИП мойка" comment="" datetime="" latitude=""/>
-    <hotspots height="0" wordwrap="1" width="330">
-      <label enabled="1" height="0" bordercolor="0xaaff7f" borderradius="5" backgroundalpha="1" background="1" wordwrap="1" textcolor="0xffffff" border="1" textalpha="1" backgroundcolor="0x005500" width="330" borderalpha="1"/>
-      <polystyle mode="1" bordercolor="0x00aa00" backgroundalpha="0.0862745" handcursor="1" backgroundcolor="0x00aa00" borderalpha="1"/>
-      <hotspot description="" target="-71.0/0.3/70.0" url="{node21}" id="Point01" title="Лаборатория по оценке качества &lt;br>поступающего молока-сырья" pan="305.28" skinid="22" tilt="2.13"/>
-      <hotspot description="" target="-81.4/-0.2/66.4" url="{node19}" id="Point02" title="Назад к молокоприемному&lt;br> отделению" pan="-224.05" skinid="22" tilt="-2.42"/>
-      <polyhotspot description="" target="_blank" url="" id="Poly01" title="&lt;font size=&quot;4&quot; >Двухконтурная мойка: предназначается для санитарной обработки емкостного оборудования и линий сырого молока. &#xa;&lt;/font>">
+    <userdata heading="0" author="" comment="" source="" description="СИП мойка. Участок безразборной мойки оборудования.  СИП мойка полностью автоматизирована." datetime="" tags="====Агрохолдинг Белозорие" latitude="" title="СИП мойка" info="" copyright="" nodeid="node20" customnodeid="" longitude=""/>
+    <hotspots wordwrap="1" height="0" width="330">
+      <label bordercolor="0xaaff7f" backgroundcolor="0x005500" borderalpha="1" wordwrap="1" background="1" enabled="1" backgroundalpha="1" height="0" borderradius="5" width="330" textcolor="0xffffff" border="1" textalpha="1"/>
+      <polystyle bordercolor="0x00aa00" backgroundcolor="0x00aa00" borderalpha="1" backgroundalpha="0.0862745" mode="1" handcursor="1"/>
+      <hotspot id="Point02" description="" url="{node19}" tilt="-2.42" title="Назад к молокоприемному&lt;br> отделению" pan="-224.05" skinid="22" target="-81.4/-0.2/66.4"/>
+      <polyhotspot id="Poly01" description="" url="" title="&lt;font size=&quot;4&quot; >Двухконтурная мойка: предназначается для санитарной обработки емкостного оборудования и линий сырого молока. &#xa;&lt;/font>" target="_blank">
         <polystring>-241.78/-12.65|-240.86/21.78|-288.83/49.87|-319.31/47.83|-314.31/4.39|-312.29/-37.7|-295.68/-55.6</polystring>
       </polyhotspot>
-      <polyhotspot description="" target="_blank" url="" id="Poly02" title="&lt;font size=&quot;4&quot; >Четырехконтурная мойка: для санитарной обработки емкостного оборудования и линий термообработанного сырья и готовой продукции. &#xa;При проведении санитарной обработки используются щелочные, кислотные и дезинфицирующие растворы. &lt;/font>">
+      <polyhotspot id="Poly02" description="" url="" title="&lt;font size=&quot;4&quot; >Четырехконтурная мойка: для санитарной обработки емкостного оборудования и линий термообработанного сырья и готовой продукции. &#xa;При проведении санитарной обработки используются щелочные, кислотные и дезинфицирующие растворы. &lt;/font>" target="_blank">
         <polystring>-354.63/40.34|-352.92/-22.52|-27.39/-42.73|-52.16/-4.6|-51.27/11.05|-22.76/35.58|-353.33/46.39</polystring>
       </polyhotspot>
     </hotspots>
     <media/>
-    <transition enabled="0" type="crossdissolve" softedge="0" zoomfov="20" zoomoutpause="1" zoomin="0" blendcolor="0x000000" zoomspeed="2" zoomout="0" blendtime="1"/>
-    <autorotate enabled="1" useanimation="0" nodefilter="" nodedelay="0.00" noderandom="1" returntohorizon="0.000" speed="0.020" delay="7.00" startloaded="0"/>
-    <animation syncanimationwithvideo="0" animsequence="Animation01" useinautorotation="0"/>
-    <control invertwheel="0" rubberband="0" lockedkeyboardzoom="0" contextprojections="0" speedwheel="1" invertcontrol="1" sensitivity="8" simulatemass="1" lockedmouse="0" lockedwheel="0" dblclickfullscreen="0" hideabout="1" lockedkeyboard="0" contextfullscreen="1"/>
-  </panorama>
-  <panorama id="node21" hideabout="1">
-    <input levelingpitch="0" height="3000" levelingroll="0" overlap="1" levelbias="0.400" leveltileurl="tiles/node21/cf_%c/l_%l/c_%x/tile_%y.jpg" leveltilesize="510" width="3000" levelbiashidpi="1.000">
-      <level height="3000" predecode="0" preload="0" width="3000"/>
-      <level height="1500" predecode="0" preload="0" width="1500"/>
-      <level height="750" predecode="0" preload="0" width="750"/>
-      <level height="375" predecode="1" preload="1" width="375"/>
-      <preview strip="1" color="0x808080"/>
-    </input>
-    <view pannorth="0" fovmode="0">
-      <start projection="4" fov="70" pan="0" tilt="0"/>
-      <flyin projection="9" fov="170" pan="0" tilt="-90"/>
-      <min fov="5" pan="0" tilt="-64.5"/>
-      <max scaletofit="1" fov="120" fovfisheye="360" pan="360" tilt="90" fovstereographic="270"/>
-    </view>
-    <userdata longitude="" customnodeid="" description="Лаборатория по оценке качества поступающего молока-сырьяВсё поступающее молоко-сырье подтверждается контролю на наличие антибиотиков, физико-химических показателей (массовая доля жирности, массовая доля белка, кислотности, плотности, группы чистоты, термоустойчивости, органолептических  показателей)" info="" author="" nodeid="node21" copyright="" source="" tags="====Агрохолдинг Белозорие" heading="0" title="Лаборатория оц. качества молока-сырья" comment="" datetime="" latitude=""/>
-    <hotspots height="0" wordwrap="1" width="330">
-      <label enabled="1" height="0" bordercolor="0xaaff7f" borderradius="5" backgroundalpha="1" background="1" wordwrap="1" textcolor="0xffffff" border="1" textalpha="1" backgroundcolor="0x005500" width="330" borderalpha="1"/>
-      <polystyle mode="1" bordercolor="0x00aa00" backgroundalpha="0.0862745" handcursor="1" backgroundcolor="0x00aa00" borderalpha="1"/>
-      <hotspot description="" target="-77.1/-2.8/91.3" url="{node35}" id="Point01" title="Санпропускник" pan="45.73" skinid="22" tilt="8.18"/>
-      <hotspot description="" target="-19.7/-1.5/70.0" url="{node20}" id="Point02" title="Назад к &lt;br>СИП мойке" pan="-358.71" skinid="22" tilt="9.36"/>
-      <polyhotspot description="Лаборатория по оценке качества поступающего молока-сырьяВсё поступающее молоко-сырье подтверждается контролю на наличие антибиотиков, физико-химических показателей (массовая доля жирности, массовая доля белка, кислотности, плотности, группы чистоты, термоустойчивости, органолептических  показателей)" target="_blank" url="" id="Poly01" title="Лаборатория по оценке качества поступающего молока-сырьяВсё поступающее молоко-сырье подтверждается контролю на наличие антибиотиков, физико-химических показателей (массовая доля жирности, массовая доля белка, кислотности, плотности, группы чистоты, термоустойчивости, органолептических  показателей)">
-        <polystring>-22.66/-40.25|-23.79/30.93|-143.33/24.46|-142.86/-23.33|-130.14/-32.1|-129.24/-43.89</polystring>
-      </polyhotspot>
-    </hotspots>
-    <media/>
-    <transition enabled="0" type="crossdissolve" softedge="0" zoomfov="20" zoomoutpause="1" zoomin="0" blendcolor="0x000000" zoomspeed="2" zoomout="0" blendtime="1"/>
-    <autorotate enabled="1" useanimation="0" nodefilter="" nodedelay="0.00" noderandom="1" returntohorizon="0.000" speed="0.020" delay="7.00" startloaded="0"/>
-    <animation syncanimationwithvideo="0" animsequence="Animation01" useinautorotation="0"/>
-    <control invertwheel="0" rubberband="0" lockedkeyboardzoom="0" contextprojections="0" speedwheel="1" invertcontrol="1" sensitivity="8" simulatemass="1" lockedmouse="0" lockedwheel="0" dblclickfullscreen="0" hideabout="1" lockedkeyboard="0" contextfullscreen="1"/>
-  </panorama>
-  <panorama id="node35" hideabout="1">
-    <input levelingpitch="0" height="3000" levelingroll="0" overlap="1" levelbias="0.400" leveltileurl="tiles/node35/cf_%c/l_%l/c_%x/tile_%y.jpg" leveltilesize="510" width="3000" levelbiashidpi="1.000">
-      <level height="3000" predecode="0" preload="0" width="3000"/>
-      <level height="1500" predecode="0" preload="0" width="1500"/>
-      <level height="750" predecode="0" preload="0" width="750"/>
-      <level height="375" predecode="1" preload="1" width="375"/>
-      <preview strip="1" color="0x808080"/>
-    </input>
-    <view pannorth="0" fovmode="0">
-      <start projection="4" fov="92.8406" pan="-54.1909" tilt="1.08032"/>
-      <flyin projection="9" fov="170" pan="0" tilt="-90"/>
-      <min pan="0" tilt="-66.33" fovpixel="2"/>
-      <max scaletofit="1" fov="120" fovfisheye="360" pan="360" tilt="90" fovstereographic="270"/>
-    </view>
-    <userdata longitude="" customnodeid="" description="////////////////" info="" author="" nodeid="node35" copyright="" source="" tags="====Агрохолдинг Белозорие-2" heading="0" title="Санпропускник" comment="" datetime="04.04.2023 13:45" latitude=""/>
-    <hotspots height="0" wordwrap="1" width="330">
-      <label enabled="1" height="0" bordercolor="0xaaff7f" borderradius="5" backgroundalpha="1" background="1" wordwrap="1" textcolor="0xffffff" border="1" textalpha="1" backgroundcolor="0x005500" width="330" borderalpha="1"/>
-      <polystyle mode="1" bordercolor="0x00aa00" backgroundalpha="0.0862745" handcursor="1" backgroundcolor="0x00aa00" borderalpha="1"/>
-      <hotspot description="" target="7.2/-0.5/83.7" url="{node21}" id="Point01" title="Назад в лабораторию" pan="-245.46" skinid="2" tilt="-5.36"/>
-      <hotspot description="" target="28.5/-3.4/90.9" url="{node23}" id="Point03" title="Аппаратный&lt;br>цех" pan="-86.07" skinid="22" tilt="5.02"/>
-    </hotspots>
-    <media/>
-    <transition enabled="0" type="crossdissolve" softedge="0" zoomfov="20" zoomoutpause="1" zoomin="0" blendcolor="0x000000" zoomspeed="2" zoomout="0" blendtime="1"/>
-    <autorotate enabled="1" useanimation="0" nodefilter="" nodedelay="0.00" noderandom="1" returntohorizon="0.000" speed="0.020" delay="7.00" startloaded="0"/>
-    <animation syncanimationwithvideo="0" animsequence="Animation01" useinautorotation="0"/>
-    <control invertwheel="0" rubberband="0" lockedkeyboardzoom="0" contextprojections="0" speedwheel="1" invertcontrol="1" sensitivity="8" simulatemass="1" lockedmouse="0" lockedwheel="0" dblclickfullscreen="0" hideabout="1" lockedkeyboard="0" contextfullscreen="1"/>
-  </panorama>
-  <panorama id="node23" hideabout="1">
-    <input levelingpitch="0" height="3000" levelingroll="0" overlap="1" levelbias="0.400" leveltileurl="tiles/node23/cf_%c/l_%l/c_%x/tile_%y.jpg" leveltilesize="510" width="3000" levelbiashidpi="1.000">
-      <level height="3000" predecode="0" preload="0" width="3000"/>
-      <level height="1500" predecode="0" preload="0" width="1500"/>
-      <level height="750" predecode="0" preload="0" width="750"/>
-      <level height="375" predecode="1" preload="1" width="375"/>
-      <preview strip="1" color="0x808080"/>
-    </input>
-    <view pannorth="0" fovmode="0">
-      <start projection="4" fov="92.8406" pan="67.3278" tilt="5.31607"/>
-      <flyin projection="9" fov="170" pan="0" tilt="-90"/>
-      <min fov="5" pan="0" tilt="-66.1"/>
-      <max scaletofit="1" fov="120" fovfisheye="360" pan="360" tilt="90" fovstereographic="270"/>
-    </view>
-    <userdata longitude="" customnodeid="" description="Отделение закваски , Лаборатория микробиологических исследований, Лаборатория физико-химических исследований." info="" author="" nodeid="node23" copyright="" source="" tags="====Агрохолдинг Белозорие" heading="0" title="Второй этаж" comment="" datetime="" latitude=""/>
-    <hotspots height="0" wordwrap="1" width="330">
-      <label enabled="1" height="0" bordercolor="0xaaff7f" borderradius="5" backgroundalpha="1" background="1" wordwrap="1" textcolor="0xffffff" border="1" textalpha="1" backgroundcolor="0x005500" width="330" borderalpha="1"/>
-      <polystyle mode="1" bordercolor="0x00aa00" backgroundalpha="0.0862745" handcursor="1" backgroundcolor="0x00aa00" borderalpha="1"/>
-      <hotspot description="" target="-34.7/-3.9/100.0" url="{node35}" id="Point01" title="Назад к санпропускнику" pan="119.49" skinid="2" tilt="-9.04"/>
-      <hotspot description="" target="-14.9839/-5.06404/76.6701" url="{node22}" id="Point02" title="Лаборатория физико-химических исследований" pan="-150.56" skinid="2" tilt="-16.44"/>
-      <hotspot description="" target="3.9/-14.3/58.6" url="{node42}" id="Point03" title="Автоматизированные рабочие места операторов" pan="-285.02" skinid="2" tilt="-2.82"/>
-      <hotspot description="" target="134.8/-0.0/70.0" url="{node37}" id="Point04" title="В аппаратный цех" pan="-300.52" skinid="2" tilt="4.25"/>
-      <polyhotspot description="" target="_blank" url="" id="Poly01" title="АО Молоко работает частично на производственных заквасках, которые производятся в заквасочном отделении, что способствует получению молочных продуктов с высокими органолептическими показателями. Имеется отделение кефирных грибков, которые используются для производства грибковой закваски и получения настоящего кефира. История жизни кефирных грибков насчитывает более 70 лет. Доступ ограничен.">
-        <polystring>-349.75/16.75|-46.39/18.3|-45.44/-58.52|-346.46/-53.77</polystring>
-      </polyhotspot>
-      <polyhotspot description="" target="_blank" url="" id="Poly03" title="Лаборатория микробиологических исследований.&#xa;В лаборатории микробиологических исследований проводят  исследования сырья, молочных продуктов, поступающих компонентов на микробиологические показатели. Лаборатория имеет лицензию. Доступ ограничен.&#xa;">
-        <polystring>-132.53/-31.34|-134.02/14.94|-119.83/5.36|-118.19/3.05|-118.28/-10.5|-124.97/-20.58</polystring>
-      </polyhotspot>
-    </hotspots>
-    <media/>
-    <transition enabled="0" type="crossdissolve" softedge="0" zoomfov="20" zoomoutpause="1" zoomin="0" blendcolor="0x000000" zoomspeed="2" zoomout="0" blendtime="1"/>
-    <autorotate enabled="1" useanimation="0" nodefilter="" nodedelay="0.00" noderandom="1" returntohorizon="0.000" speed="0.020" delay="7.00" startloaded="0"/>
-    <animation syncanimationwithvideo="0" animsequence="Animation01" useinautorotation="0"/>
-    <control invertwheel="0" rubberband="0" lockedkeyboardzoom="0" contextprojections="0" speedwheel="1" invertcontrol="1" sensitivity="8" simulatemass="1" lockedmouse="0" lockedwheel="0" dblclickfullscreen="0" hideabout="1" lockedkeyboard="0" contextfullscreen="1"/>
+    <transition zoomout="0" type="crossdissolve" softedge="0" zoomafterinfov="90" zoomspeed="2" zoomoutpause="1" enabled="0" blendcolor="0x000000" blendtime="1" zoomfov="20" zoomafteroutfov="20" zoomin="0"/>
+    <autorotate useanimation="0" nodedelay="4.00" noderandom="0" speed="0.020" startloaded="0" enabled="1" delay="4.00" returntohorizon="0.000" nodefilter=""/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01"/>
+    <control sensitivity="8" rubberband="0" invertcontrol="1" contextfullscreen="1" lockedwheel="0" speedwheel="1" contextvr="1" lockedkeyboardzoom="0" invertwheel="0" dblclickfullscreen="0" contextprojections="0" simulatemass="1" lockedmouse="0" lockedkeyboard="0" hideabout="1"/>
   </panorama>
   <panorama id="node22" hideabout="1">
-    <input levelingpitch="0" height="3000" levelingroll="0" overlap="1" levelbias="0.400" leveltileurl="tiles/node22/cf_%c/l_%l/c_%x/tile_%y.jpg" leveltilesize="510" width="3000" levelbiashidpi="1.000">
-      <level height="3000" predecode="0" preload="0" width="3000"/>
-      <level height="1500" predecode="0" preload="0" width="1500"/>
-      <level height="750" predecode="0" preload="0" width="750"/>
-      <level height="375" predecode="1" preload="1" width="375"/>
-      <preview strip="1" color="0x808080"/>
+    <input tile1url="images/10-ЛАБОРАТОРИЯ-2-Panorama_o_1.jpg" prev0url="images/10-ЛАБОРАТОРИЯ-2-Panorama_o_preview_0.jpg" tile0url="images/10-ЛАБОРАТОРИЯ-2-Panorama_o_0.jpg" levelingroll="0" prev3url="images/10-ЛАБОРАТОРИЯ-2-Panorama_o_preview_3.jpg" tilescale="1.033333" tile2url="images/10-ЛАБОРАТОРИЯ-2-Panorama_o_2.jpg" prev1url="images/10-ЛАБОРАТОРИЯ-2-Panorama_o_preview_1.jpg" prev4url="images/10-ЛАБОРАТОРИЯ-2-Panorama_o_preview_4.jpg" prev5url="images/10-ЛАБОРАТОРИЯ-2-Panorama_o_preview_5.jpg" tile3url="images/10-ЛАБОРАТОРИЯ-2-Panorama_o_3.jpg" tilesize="300" levelingpitch="0" tile4url="images/10-ЛАБОРАТОРИЯ-2-Panorama_o_4.jpg" prev2url="images/10-ЛАБОРАТОРИЯ-2-Panorama_o_preview_2.jpg" tile5url="images/10-ЛАБОРАТОРИЯ-2-Panorama_o_5.jpg">
+      <preview color="0x808080"/>
     </input>
     <view pannorth="0" fovmode="0">
-      <start projection="4" fov="92.84" pan="81.28" tilt="2.26"/>
-      <flyin projection="9" fov="170" pan="0" tilt="-90"/>
-      <min fov="5" pan="0" tilt="-65.4"/>
-      <max scaletofit="1" fov="120" fovfisheye="360" pan="360" tilt="90" fovstereographic="270"/>
+      <start fov="92.84" projection="4" tilt="2.26" pan="81.28"/>
+      <flyin fov="170" projection="9" tilt="-90" pan="0"/>
+      <min fov="5" tilt="-65.4" pan="0"/>
+      <max fovfisheye="360" fov="120" tilt="90" pan="360" scaletofit="1" fovstereographic="270"/>
     </view>
-    <userdata longitude="" customnodeid="" description="Лаборатория физико-химических исследований. В лаборатории физико-химических исследований осуществляется контроль полуфабрикатов и готовой молочной продукции на содержание жира, белка, сухих веществ, кислотности. Лаборатория аттестована." info="" author="" nodeid="node22" copyright="" source="" tags="====Агрохолдинг Белозорие" heading="0" title="Лаборатория физико-химических исследований" comment="" datetime="" latitude=""/>
-    <hotspots height="0" wordwrap="1" width="330">
-      <label enabled="1" height="0" bordercolor="0xaaff7f" borderradius="5" backgroundalpha="1" background="1" wordwrap="1" textcolor="0xffffff" border="1" textalpha="1" backgroundcolor="0x005500" width="330" borderalpha="1"/>
-      <polystyle mode="1" bordercolor="0x00aa00" backgroundalpha="0.0862745" handcursor="1" backgroundcolor="0x00aa00" borderalpha="1"/>
-      <hotspot description="" target="59.5/1.4/76.9" url="{node23}" id="Point01" title="Назад" pan="74.11" skinid="22" tilt="-5.15"/>
+    <userdata heading="0" author="" comment="" source="" description="Лаборатория физико-химических исследований. В лаборатории физико-химических исследований осуществляется контроль полуфабрикатов и готовой молочной продукции на содержание жира, белка, сухих веществ, кислотности. Лаборатория аттестована." datetime="" tags="====Агрохолдинг Белозорие" latitude="" title="Лаборатория физико-химических исследований" info="" copyright="" nodeid="node22" customnodeid="" longitude=""/>
+    <hotspots wordwrap="1" height="0" width="330">
+      <label bordercolor="0xaaff7f" backgroundcolor="0x005500" borderalpha="1" wordwrap="1" background="1" enabled="1" backgroundalpha="1" height="0" borderradius="5" width="330" textcolor="0xffffff" border="1" textalpha="1"/>
+      <polystyle bordercolor="0x00aa00" backgroundcolor="0x00aa00" borderalpha="1" backgroundalpha="0.0862745" mode="1" handcursor="1"/>
     </hotspots>
     <media/>
-    <transition enabled="0" type="crossdissolve" softedge="0" zoomfov="20" zoomoutpause="1" zoomin="0" blendcolor="0x000000" zoomspeed="2" zoomout="0" blendtime="1"/>
-    <autorotate enabled="1" useanimation="0" nodefilter="" nodedelay="0.00" noderandom="1" returntohorizon="0.000" speed="0.020" delay="7.00" startloaded="0"/>
-    <animation syncanimationwithvideo="0" animsequence="Animation01" useinautorotation="0"/>
-    <control invertwheel="0" rubberband="0" lockedkeyboardzoom="0" contextprojections="0" speedwheel="1" invertcontrol="1" sensitivity="8" simulatemass="1" lockedmouse="0" lockedwheel="0" dblclickfullscreen="0" hideabout="1" lockedkeyboard="0" contextfullscreen="1"/>
+    <transition zoomout="0" type="crossdissolve" softedge="0" zoomafterinfov="90" zoomspeed="2" zoomoutpause="1" enabled="0" blendcolor="0x000000" blendtime="1" zoomfov="20" zoomafteroutfov="20" zoomin="0"/>
+    <autorotate useanimation="0" nodedelay="4.00" noderandom="0" speed="0.020" startloaded="0" enabled="1" delay="4.00" returntohorizon="0.000" nodefilter=""/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01"/>
+    <control sensitivity="8" rubberband="0" invertcontrol="1" contextfullscreen="1" lockedwheel="0" speedwheel="1" contextvr="1" lockedkeyboardzoom="0" invertwheel="0" dblclickfullscreen="0" contextprojections="0" simulatemass="1" lockedmouse="0" lockedkeyboard="0" hideabout="1"/>
   </panorama>
   <panorama id="node42" hideabout="1">
-    <input levelingpitch="0" height="3000" levelingroll="0" overlap="1" levelbias="0.400" leveltileurl="tiles/node42/cf_%c/l_%l/c_%x/tile_%y.jpg" leveltilesize="510" width="3000" levelbiashidpi="1.000">
-      <level height="3000" predecode="0" preload="0" width="3000"/>
-      <level height="1500" predecode="0" preload="0" width="1500"/>
-      <level height="750" predecode="0" preload="0" width="750"/>
-      <level height="375" predecode="1" preload="1" width="375"/>
-      <preview strip="1" color="0x808080"/>
+    <input tile1url="images/sRGB-2023-zavod2-8-disp Panorama_o_1.jpg" prev0url="images/sRGB-2023-zavod2-8-disp Panorama_o_preview_0.jpg" tile0url="images/sRGB-2023-zavod2-8-disp Panorama_o_0.jpg" levelingroll="0" prev3url="images/sRGB-2023-zavod2-8-disp Panorama_o_preview_3.jpg" tilescale="1.033333" tile2url="images/sRGB-2023-zavod2-8-disp Panorama_o_2.jpg" prev1url="images/sRGB-2023-zavod2-8-disp Panorama_o_preview_1.jpg" prev4url="images/sRGB-2023-zavod2-8-disp Panorama_o_preview_4.jpg" prev5url="images/sRGB-2023-zavod2-8-disp Panorama_o_preview_5.jpg" tile3url="images/sRGB-2023-zavod2-8-disp Panorama_o_3.jpg" tilesize="300" levelingpitch="0" tile4url="images/sRGB-2023-zavod2-8-disp Panorama_o_4.jpg" prev2url="images/sRGB-2023-zavod2-8-disp Panorama_o_preview_2.jpg" tile5url="images/sRGB-2023-zavod2-8-disp Panorama_o_5.jpg">
+      <preview color="0x808080"/>
     </input>
     <view pannorth="0" fovmode="0">
-      <start projection="4" fov="68.7414" pan="5.86367" tilt="-6.90307"/>
-      <flyin projection="9" fov="170" pan="0" tilt="-90"/>
-      <min pan="0" tilt="-65.31" fovpixel="2"/>
-      <max scaletofit="1" fov="120" fovfisheye="360" pan="360" tilt="90" fovstereographic="270"/>
+      <start fov="68.7414" projection="4" tilt="-6.90307" pan="5.86367"/>
+      <flyin fov="170" projection="9" tilt="-90" pan="0"/>
+      <min tilt="-65.31" pan="0" fovpixel="2"/>
+      <max fovfisheye="360" fov="120" tilt="90" pan="360" scaletofit="1" fovstereographic="270"/>
     </view>
-    <userdata longitude="" customnodeid="" description="Автоматизированные рабочие места операторов." info="" author="" nodeid="node42" copyright="" source="" tags="====Агрохолдинг Белозорие-2" heading="0" title="АРМ операторов" comment="" datetime="04.04.2023 13:06" latitude=""/>
-    <hotspots height="0" wordwrap="1" width="330">
-      <label enabled="1" height="0" bordercolor="0xaaff7f" borderradius="5" backgroundalpha="1" background="1" wordwrap="1" textcolor="0xffffff" border="1" textalpha="1" backgroundcolor="0x005500" width="330" borderalpha="1"/>
-      <polystyle mode="1" bordercolor="0x00aa00" backgroundalpha="0.0862745" handcursor="1" backgroundcolor="0x00aa00" borderalpha="1"/>
-      <hotspot description="" target="83.5/-1.1/70.0" url="{node23}" id="Point01" title="Назад" pan="-57.63" skinid="2" tilt="-3.39"/>
+    <userdata heading="0" author="" comment="" source="" description="Автоматизированные рабочие места операторов." datetime="04.04.2023 13:06" tags="====Агрохолдинг Белозорие-2" latitude="" title="АРМ операторов" info="" copyright="" nodeid="node42" customnodeid="" longitude=""/>
+    <hotspots wordwrap="1" height="0" width="330">
+      <label bordercolor="0xaaff7f" backgroundcolor="0x005500" borderalpha="1" wordwrap="1" background="1" enabled="1" backgroundalpha="1" height="0" borderradius="5" width="330" textcolor="0xffffff" border="1" textalpha="1"/>
+      <polystyle bordercolor="0x00aa00" backgroundcolor="0x00aa00" borderalpha="1" backgroundalpha="0.0862745" mode="1" handcursor="1"/>
     </hotspots>
     <media/>
-    <transition enabled="0" type="crossdissolve" softedge="0" zoomfov="20" zoomoutpause="1" zoomin="0" blendcolor="0x000000" zoomspeed="2" zoomout="0" blendtime="1"/>
-    <autorotate enabled="1" useanimation="0" nodefilter="" nodedelay="0.00" noderandom="1" returntohorizon="0.000" speed="0.020" delay="7.00" startloaded="0"/>
-    <animation syncanimationwithvideo="0" animsequence="Animation01" useinautorotation="0"/>
-    <control invertwheel="0" rubberband="0" lockedkeyboardzoom="0" contextprojections="0" speedwheel="1" invertcontrol="1" sensitivity="8" simulatemass="1" lockedmouse="0" lockedwheel="0" dblclickfullscreen="0" hideabout="1" lockedkeyboard="0" contextfullscreen="1"/>
+    <transition zoomout="0" type="crossdissolve" softedge="0" zoomafterinfov="90" zoomspeed="2" zoomoutpause="1" enabled="0" blendcolor="0x000000" blendtime="1" zoomfov="20" zoomafteroutfov="20" zoomin="0"/>
+    <autorotate useanimation="0" nodedelay="4.00" noderandom="0" speed="0.020" startloaded="0" enabled="1" delay="4.00" returntohorizon="0.000" nodefilter=""/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01"/>
+    <control sensitivity="8" rubberband="0" invertcontrol="1" contextfullscreen="1" lockedwheel="0" speedwheel="1" contextvr="1" lockedkeyboardzoom="0" invertwheel="0" dblclickfullscreen="0" contextprojections="0" simulatemass="1" lockedmouse="0" lockedkeyboard="0" hideabout="1"/>
   </panorama>
   <panorama id="node37" hideabout="1">
-    <input levelingpitch="0" height="3050" levelingroll="0" overlap="1" levelbias="0.400" leveltileurl="tiles/node37/cf_%c/l_%l/c_%x/tile_%y.jpg" leveltilesize="510" width="3050" levelbiashidpi="1.000">
-      <level height="3050" predecode="0" preload="0" width="3050"/>
-      <level height="1525" predecode="0" preload="0" width="1525"/>
-      <level height="762" predecode="0" preload="0" width="762"/>
-      <level height="381" predecode="1" preload="1" width="381"/>
-      <preview strip="1" color="0x808080"/>
+    <input tile1url="images/sRGB-2023-zavod2-3-(2-LEV-1) Panorama_o_1.jpg" prev0url="images/sRGB-2023-zavod2-3-(2-LEV-1) Panorama_o_preview_0.jpg" tile0url="images/sRGB-2023-zavod2-3-(2-LEV-1) Panorama_o_0.jpg" levelingroll="0" prev3url="images/sRGB-2023-zavod2-3-(2-LEV-1) Panorama_o_preview_3.jpg" tilescale="1.033333" tile2url="images/sRGB-2023-zavod2-3-(2-LEV-1) Panorama_o_2.jpg" prev1url="images/sRGB-2023-zavod2-3-(2-LEV-1) Panorama_o_preview_1.jpg" prev4url="images/sRGB-2023-zavod2-3-(2-LEV-1) Panorama_o_preview_4.jpg" prev5url="images/sRGB-2023-zavod2-3-(2-LEV-1) Panorama_o_preview_5.jpg" tile3url="images/sRGB-2023-zavod2-3-(2-LEV-1) Panorama_o_3.jpg" tilesize="300" levelingpitch="0" tile4url="images/sRGB-2023-zavod2-3-(2-LEV-1) Panorama_o_4.jpg" prev2url="images/sRGB-2023-zavod2-3-(2-LEV-1) Panorama_o_preview_2.jpg" tile5url="images/sRGB-2023-zavod2-3-(2-LEV-1) Panorama_o_5.jpg">
+      <preview color="0x808080"/>
     </input>
     <view pannorth="0" fovmode="0">
-      <start projection="4" fov="70" pan="0" tilt="0"/>
-      <flyin projection="9" fov="170" pan="0" tilt="-90"/>
-      <min pan="0" tilt="-63.58" fovpixel="2"/>
-      <max scaletofit="1" fov="120" fovfisheye="360" pan="360" tilt="90" fovstereographic="270"/>
+      <start fov="70" projection="4" tilt="0" pan="0"/>
+      <flyin fov="170" projection="9" tilt="-90" pan="0"/>
+      <min tilt="-63.58" pan="0" fovpixel="2"/>
+      <max fovfisheye="360" fov="120" tilt="90" pan="360" scaletofit="1" fovstereographic="270"/>
     </view>
-    <userdata longitude="" customnodeid="" description="Аппаратных цех предназначен для проведения процессов очистки, сепарирования, температурной обработки, составления нормализованных смесей по жиру и белку, сквашивания, резервирования (хранения). " info="" author="" nodeid="node37" copyright="" source="" tags="====Агрохолдинг Белозорие-2" heading="0" title="Аппаратный цех" comment="" datetime="04.04.2023 12:58" latitude=""/>
-    <hotspots height="0" wordwrap="1" width="330">
-      <label enabled="1" height="0" bordercolor="0xaaff7f" borderradius="5" backgroundalpha="1" background="1" wordwrap="1" textcolor="0xffffff" border="1" textalpha="1" backgroundcolor="0x005500" width="330" borderalpha="1"/>
-      <polystyle mode="1" bordercolor="0x00aa00" backgroundalpha="0.0862745" handcursor="1" backgroundcolor="0x00aa00" borderalpha="1"/>
-      <hotspot description="" target="70.5/-1.8/70.0" url="{node23}" id="Point01" title="Назад" pan="-48.09" skinid="2" tilt="-1.46"/>
-      <hotspot description="" target="109.7/-0.4/70.0" url="{node38}" id="Point02" title="Аппаратный цех" pan="-224.23" skinid="2" tilt="-2.02"/>
+    <userdata heading="0" author="" comment="" source="" description="Аппаратных цех предназначен для проведения процессов очистки, сепарирования, температурной обработки, составления нормализованных смесей по жиру и белку, сквашивания, резервирования (хранения). " datetime="04.04.2023 12:58" tags="====Агрохолдинг Белозорие-2" latitude="" title="Аппаратный цех" info="" copyright="" nodeid="node37" customnodeid="" longitude=""/>
+    <hotspots wordwrap="1" height="0" width="330">
+      <label bordercolor="0xaaff7f" backgroundcolor="0x005500" borderalpha="1" wordwrap="1" background="1" enabled="1" backgroundalpha="1" height="0" borderradius="5" width="330" textcolor="0xffffff" border="1" textalpha="1"/>
+      <polystyle bordercolor="0x00aa00" backgroundcolor="0x00aa00" borderalpha="1" backgroundalpha="0.0862745" mode="1" handcursor="1"/>
+      <hotspot id="Point02" description="" url="{node38}" tilt="-2.02" title="Аппаратный цех" pan="-224.23" skinid="2" target="109.7/-0.4/70.0"/>
     </hotspots>
     <media/>
-    <transition enabled="0" type="crossdissolve" softedge="0" zoomfov="20" zoomoutpause="1" zoomin="0" blendcolor="0x000000" zoomspeed="2" zoomout="0" blendtime="1"/>
-    <autorotate enabled="1" useanimation="0" nodefilter="" nodedelay="0.00" noderandom="1" returntohorizon="0.000" speed="0.020" delay="7.00" startloaded="0"/>
-    <animation syncanimationwithvideo="0" animsequence="Animation01" useinautorotation="0"/>
-    <control invertwheel="0" rubberband="0" lockedkeyboardzoom="0" contextprojections="0" speedwheel="1" invertcontrol="1" sensitivity="8" simulatemass="1" lockedmouse="0" lockedwheel="0" dblclickfullscreen="0" hideabout="1" lockedkeyboard="0" contextfullscreen="1"/>
+    <transition zoomout="0" type="crossdissolve" softedge="0" zoomafterinfov="90" zoomspeed="2" zoomoutpause="1" enabled="0" blendcolor="0x000000" blendtime="1" zoomfov="20" zoomafteroutfov="20" zoomin="0"/>
+    <autorotate useanimation="0" nodedelay="4.00" noderandom="0" speed="0.020" startloaded="0" enabled="1" delay="4.00" returntohorizon="0.000" nodefilter=""/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01"/>
+    <control sensitivity="8" rubberband="0" invertcontrol="1" contextfullscreen="1" lockedwheel="0" speedwheel="1" contextvr="1" lockedkeyboardzoom="0" invertwheel="0" dblclickfullscreen="0" contextprojections="0" simulatemass="1" lockedmouse="0" lockedkeyboard="0" hideabout="1"/>
   </panorama>
   <panorama id="node38" hideabout="1">
-    <input levelingpitch="0" height="3000" levelingroll="0" overlap="1" levelbias="0.400" leveltileurl="tiles/node38/cf_%c/l_%l/c_%x/tile_%y.jpg" leveltilesize="510" width="3000" levelbiashidpi="1.000">
-      <level height="3000" predecode="0" preload="0" width="3000"/>
-      <level height="1500" predecode="0" preload="0" width="1500"/>
-      <level height="750" predecode="0" preload="0" width="750"/>
-      <level height="375" predecode="1" preload="1" width="375"/>
-      <preview strip="1" color="0x808080"/>
+    <input tile1url="images/sRGB-2023-zavod2-4 Panorama_o_1.jpg" prev0url="images/sRGB-2023-zavod2-4 Panorama_o_preview_0.jpg" tile0url="images/sRGB-2023-zavod2-4 Panorama_o_0.jpg" levelingroll="0" prev3url="images/sRGB-2023-zavod2-4 Panorama_o_preview_3.jpg" tilescale="1.033333" tile2url="images/sRGB-2023-zavod2-4 Panorama_o_2.jpg" prev1url="images/sRGB-2023-zavod2-4 Panorama_o_preview_1.jpg" prev4url="images/sRGB-2023-zavod2-4 Panorama_o_preview_4.jpg" prev5url="images/sRGB-2023-zavod2-4 Panorama_o_preview_5.jpg" tile3url="images/sRGB-2023-zavod2-4 Panorama_o_3.jpg" tilesize="300" levelingpitch="0" tile4url="images/sRGB-2023-zavod2-4 Panorama_o_4.jpg" prev2url="images/sRGB-2023-zavod2-4 Panorama_o_preview_2.jpg" tile5url="images/sRGB-2023-zavod2-4 Panorama_o_5.jpg">
+      <preview color="0x808080"/>
     </input>
     <view pannorth="0" fovmode="0">
-      <start projection="4" fov="70" pan="0" tilt="0"/>
-      <flyin projection="9" fov="170" pan="0" tilt="-90"/>
-      <min pan="0" tilt="-64.27" fovpixel="2"/>
-      <max scaletofit="1" fov="120" fovfisheye="360" pan="360" tilt="90" fovstereographic="270"/>
+      <start fov="70" projection="4" tilt="0" pan="0"/>
+      <flyin fov="170" projection="9" tilt="-90" pan="0"/>
+      <min tilt="-64.27" pan="0" fovpixel="2"/>
+      <max fovfisheye="360" fov="120" tilt="90" pan="360" scaletofit="1" fovstereographic="270"/>
     </view>
-    <userdata longitude="" customnodeid="" description="Аппаратных цех предназначен для проведения процессов очистки, сепарирования, температурной обработки, составления нормализованных смесей по жиру и белку, сквашивания, резервирования (хранения)." info="" author="" nodeid="node38" copyright="" source="" tags="====Агрохолдинг Белозорие-2" heading="0" title="Аппаратный цех" comment="" datetime="04.04.2023 13:01" latitude=""/>
-    <hotspots height="0" wordwrap="1" width="330">
-      <label enabled="1" height="0" bordercolor="0xaaff7f" borderradius="5" backgroundalpha="1" background="1" wordwrap="1" textcolor="0xffffff" border="1" textalpha="1" backgroundcolor="0x005500" width="330" borderalpha="1"/>
-      <polystyle mode="1" bordercolor="0x00aa00" backgroundalpha="0.0862745" handcursor="1" backgroundcolor="0x00aa00" borderalpha="1"/>
-      <hotspot description="" target="82.5/9.9/70.0" url="{node33}" id="Point01" title="В цех производства творога." pan="-250.06" skinid="22" tilt="3.15"/>
-      <hotspot description="" target="-46.7/-2.0/65.6" url="{node37}" id="Point02" title="Аппаратный цех" pan="-89.08" skinid="22" tilt="0.4"/>
-      <polyhotspot description="" target="_blank" url="" id="Poly01" title="Слесарная мастерская">
+    <userdata heading="0" author="" comment="" source="" description="Аппаратных цех предназначен для проведения процессов очистки, сепарирования, температурной обработки, составления нормализованных смесей по жиру и белку, сквашивания, резервирования (хранения)." datetime="04.04.2023 13:01" tags="====Агрохолдинг Белозорие-2" latitude="" title="Аппаратный цех" info="" copyright="" nodeid="node38" customnodeid="" longitude=""/>
+    <hotspots wordwrap="1" height="0" width="330">
+      <label bordercolor="0xaaff7f" backgroundcolor="0x005500" borderalpha="1" wordwrap="1" background="1" enabled="1" backgroundalpha="1" height="0" borderradius="5" width="330" textcolor="0xffffff" border="1" textalpha="1"/>
+      <polystyle bordercolor="0x00aa00" backgroundcolor="0x00aa00" borderalpha="1" backgroundalpha="0.0862745" mode="1" handcursor="1"/>
+      <hotspot id="Point01" description="" url="{node33}" tilt="3.15" title="В цех производства творога." pan="-250.06" skinid="22" target="82.5/9.9/70.0"/>
+      <hotspot id="Point02" description="" url="{node37}" tilt="0.4" title="Аппаратный цех" pan="-89.08" skinid="22" target="-46.7/-2.0/65.6"/>
+      <polyhotspot id="Poly01" description="" url="" title="Слесарная мастерская" target="_blank">
         <polystring>-220.56/2.94|-229.24/3.74|-229.27/-9.92|-220.39/-8.72</polystring>
       </polyhotspot>
     </hotspots>
     <media/>
-    <transition enabled="0" type="crossdissolve" softedge="0" zoomfov="20" zoomoutpause="1" zoomin="0" blendcolor="0x000000" zoomspeed="2" zoomout="0" blendtime="1"/>
-    <autorotate enabled="1" useanimation="0" nodefilter="" nodedelay="0.00" noderandom="1" returntohorizon="0.000" speed="0.020" delay="7.00" startloaded="0"/>
-    <animation syncanimationwithvideo="0" animsequence="Animation01" useinautorotation="0"/>
-    <control invertwheel="0" rubberband="0" lockedkeyboardzoom="0" contextprojections="0" speedwheel="1" invertcontrol="1" sensitivity="8" simulatemass="1" lockedmouse="0" lockedwheel="0" dblclickfullscreen="0" hideabout="1" lockedkeyboard="0" contextfullscreen="1"/>
+    <transition zoomout="0" type="crossdissolve" softedge="0" zoomafterinfov="90" zoomspeed="2" zoomoutpause="1" enabled="0" blendcolor="0x000000" blendtime="1" zoomfov="20" zoomafteroutfov="20" zoomin="0"/>
+    <autorotate useanimation="0" nodedelay="4.00" noderandom="0" speed="0.020" startloaded="0" enabled="1" delay="4.00" returntohorizon="0.000" nodefilter=""/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01"/>
+    <control sensitivity="8" rubberband="0" invertcontrol="1" contextfullscreen="1" lockedwheel="0" speedwheel="1" contextvr="1" lockedkeyboardzoom="0" invertwheel="0" dblclickfullscreen="0" contextprojections="0" simulatemass="1" lockedmouse="0" lockedkeyboard="0" hideabout="1"/>
   </panorama>
   <panorama id="node40" hideabout="1">
-    <input levelingpitch="0" height="3000" levelingroll="0" overlap="1" levelbias="0.400" leveltileurl="tiles/node40/cf_%c/l_%l/c_%x/tile_%y.jpg" leveltilesize="510" width="3000" levelbiashidpi="1.000">
-      <level height="3000" predecode="0" preload="0" width="3000"/>
-      <level height="1500" predecode="0" preload="0" width="1500"/>
-      <level height="750" predecode="0" preload="0" width="750"/>
-      <level height="375" predecode="1" preload="1" width="375"/>
-      <preview strip="1" color="0x808080"/>
+    <input tile1url="images/sRGB-2023-zavod2-6 Panorama_o_1.jpg" prev0url="images/sRGB-2023-zavod2-6 Panorama_o_preview_0.jpg" tile0url="images/sRGB-2023-zavod2-6 Panorama_o_0.jpg" levelingroll="0" prev3url="images/sRGB-2023-zavod2-6 Panorama_o_preview_3.jpg" tilescale="1.033333" tile2url="images/sRGB-2023-zavod2-6 Panorama_o_2.jpg" prev1url="images/sRGB-2023-zavod2-6 Panorama_o_preview_1.jpg" prev4url="images/sRGB-2023-zavod2-6 Panorama_o_preview_4.jpg" prev5url="images/sRGB-2023-zavod2-6 Panorama_o_preview_5.jpg" tile3url="images/sRGB-2023-zavod2-6 Panorama_o_3.jpg" tilesize="300" levelingpitch="0" tile4url="images/sRGB-2023-zavod2-6 Panorama_o_4.jpg" prev2url="images/sRGB-2023-zavod2-6 Panorama_o_preview_2.jpg" tile5url="images/sRGB-2023-zavod2-6 Panorama_o_5.jpg">
+      <preview color="0x808080"/>
     </input>
     <view pannorth="0" fovmode="0">
-      <start projection="4" fov="70" pan="0" tilt="0"/>
-      <flyin projection="9" fov="170" pan="0" tilt="-90"/>
-      <min pan="-250.93" tilt="-67.12" fovpixel="2"/>
-      <max scaletofit="1" fov="120" fovfisheye="360" pan="98.18" tilt="90" fovstereographic="270"/>
+      <start fov="70" projection="4" tilt="0" pan="0"/>
+      <flyin fov="170" projection="9" tilt="-90" pan="0"/>
+      <min tilt="-67.12" pan="-250.93" fovpixel="2"/>
+      <max fovfisheye="360" fov="120" tilt="90" pan="98.18" scaletofit="1" fovstereographic="270"/>
     </view>
-    <userdata longitude="" customnodeid="" description="В цехе фасовки цельномолочной и кисломолочной продукции  происходит фасовка продукции в различные виды упаковки -  стаканчики,пюр - пак, Пэт бутылку , плёнку. Далее готовая продукция отправляется в холодильную камеру." info="" author="" nodeid="node40" copyright="" source="" tags="====Агрохолдинг Белозорие-2" heading="0" title="Цех фасовки цельно и кисломолочн. прод." comment="" datetime="04.04.2023 13:36" latitude=""/>
-    <hotspots height="0" wordwrap="1" width="330">
-      <label enabled="1" height="0" bordercolor="0xaaff7f" borderradius="5" backgroundalpha="1" background="1" wordwrap="1" textcolor="0xffffff" border="1" textalpha="1" backgroundcolor="0x005500" width="330" borderalpha="1"/>
-      <polystyle mode="1" bordercolor="0x00aa00" backgroundalpha="0.0862745" handcursor="1" backgroundcolor="0x00aa00" borderalpha="1"/>
-      <hotspot description="" target="-136.1/-11.7/52.8" url="{node34}" id="Point02" title="Розлив воды" pan="-352.74" skinid="22" tilt="1.62"/>
-      <hotspot description="" target="35.5/-11.5/32.3" url="{node47}" id="Point01" title="Склад готовой продукции" pan="-114.19" skinid="2" tilt="-5.03"/>
-      <hotspot description="" target="-36.1/1.5/70.0" url="{node39}" id="Point03" title="Назад, к фасовке творога" pan="-215.67" skinid="22" tilt="2.85"/>
+    <userdata heading="0" author="" comment="" source="" description="В цехе фасовки цельномолочной и кисломолочной продукции  происходит фасовка продукции в различные виды упаковки -  стаканчики,пюр - пак, Пэт бутылку , плёнку. Далее готовая продукция отправляется в холодильную камеру." datetime="04.04.2023 13:36" tags="====Агрохолдинг Белозорие-2" latitude="" title="Цех фасовки цельно и кисломолочн. прод." info="" copyright="" nodeid="node40" customnodeid="" longitude=""/>
+    <hotspots wordwrap="1" height="0" width="330">
+      <label bordercolor="0xaaff7f" backgroundcolor="0x005500" borderalpha="1" wordwrap="1" background="1" enabled="1" backgroundalpha="1" height="0" borderradius="5" width="330" textcolor="0xffffff" border="1" textalpha="1"/>
+      <polystyle bordercolor="0x00aa00" backgroundcolor="0x00aa00" borderalpha="1" backgroundalpha="0.0862745" mode="1" handcursor="1"/>
+      <hotspot id="Point02" description="" url="{node34}" tilt="1.62" title="Розлив воды" pan="-352.74" skinid="22" target="-136.1/-11.7/52.8"/>
+      <hotspot id="Point03" description="" url="{node39}" tilt="2.85" title="Назад, к фасовке творога" pan="-215.67" skinid="22" target="-36.1/1.5/70.0"/>
     </hotspots>
     <media/>
-    <transition enabled="0" type="crossdissolve" softedge="0" zoomfov="20" zoomoutpause="1" zoomin="0" blendcolor="0x000000" zoomspeed="2" zoomout="0" blendtime="1"/>
-    <autorotate enabled="1" useanimation="0" nodefilter="" nodedelay="0.00" noderandom="1" returntohorizon="0.000" speed="0.020" delay="7.00" startloaded="0"/>
-    <animation syncanimationwithvideo="0" animsequence="Animation01" useinautorotation="0"/>
-    <control invertwheel="0" rubberband="0" lockedkeyboardzoom="0" contextprojections="0" speedwheel="1" invertcontrol="1" sensitivity="8" simulatemass="1" lockedmouse="0" lockedwheel="0" dblclickfullscreen="0" hideabout="1" lockedkeyboard="0" contextfullscreen="1"/>
+    <transition zoomout="0" type="crossdissolve" softedge="0" zoomafterinfov="90" zoomspeed="2" zoomoutpause="1" enabled="0" blendcolor="0x000000" blendtime="1" zoomfov="20" zoomafteroutfov="20" zoomin="0"/>
+    <autorotate useanimation="0" nodedelay="4.00" noderandom="0" speed="0.020" startloaded="0" enabled="1" delay="4.00" returntohorizon="0.000" nodefilter=""/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01"/>
+    <control sensitivity="8" rubberband="0" invertcontrol="1" contextfullscreen="1" lockedwheel="0" speedwheel="1" contextvr="1" lockedkeyboardzoom="0" invertwheel="0" dblclickfullscreen="0" contextprojections="0" simulatemass="1" lockedmouse="0" lockedkeyboard="0" hideabout="1"/>
   </panorama>
   <panorama id="node34" hideabout="1">
-    <input levelingpitch="0" height="3000" levelingroll="0" overlap="1" levelbias="0.400" leveltileurl="tiles/node34/cf_%c/l_%l/c_%x/tile_%y.jpg" leveltilesize="510" width="3000" levelbiashidpi="1.000">
-      <level height="3000" predecode="0" preload="0" width="3000"/>
-      <level height="1500" predecode="0" preload="0" width="1500"/>
-      <level height="750" predecode="0" preload="0" width="750"/>
-      <level height="375" predecode="1" preload="1" width="375"/>
-      <preview strip="1" color="0x808080"/>
+    <input tile1url="images/sRGB-2023-zavod2-10-razliv-voda Panorama_o_1.jpg" prev0url="images/sRGB-2023-zavod2-10-razliv-voda Panorama_o_preview_0.jpg" tile0url="images/sRGB-2023-zavod2-10-razliv-voda Panorama_o_0.jpg" levelingroll="0" prev3url="images/sRGB-2023-zavod2-10-razliv-voda Panorama_o_preview_3.jpg" tilescale="1.033333" tile2url="images/sRGB-2023-zavod2-10-razliv-voda Panorama_o_2.jpg" prev1url="images/sRGB-2023-zavod2-10-razliv-voda Panorama_o_preview_1.jpg" prev4url="images/sRGB-2023-zavod2-10-razliv-voda Panorama_o_preview_4.jpg" prev5url="images/sRGB-2023-zavod2-10-razliv-voda Panorama_o_preview_5.jpg" tile3url="images/sRGB-2023-zavod2-10-razliv-voda Panorama_o_3.jpg" tilesize="300" levelingpitch="0" tile4url="images/sRGB-2023-zavod2-10-razliv-voda Panorama_o_4.jpg" prev2url="images/sRGB-2023-zavod2-10-razliv-voda Panorama_o_preview_2.jpg" tile5url="images/sRGB-2023-zavod2-10-razliv-voda Panorama_o_5.jpg">
+      <preview color="0x808080"/>
     </input>
     <view pannorth="0" fovmode="0">
-      <start projection="4" fov="70" pan="0" tilt="0"/>
-      <flyin projection="9" fov="170" pan="0" tilt="-90"/>
-      <min pan="0" tilt="-65.73" fovpixel="2"/>
-      <max scaletofit="1" fov="120" fovfisheye="360" pan="360" tilt="90" fovstereographic="270"/>
+      <start fov="70" projection="4" tilt="0" pan="0"/>
+      <flyin fov="170" projection="9" tilt="-90" pan="0"/>
+      <min tilt="-65.73" pan="0" fovpixel="2"/>
+      <max fovfisheye="360" fov="120" tilt="90" pan="360" scaletofit="1" fovstereographic="270"/>
     </view>
-    <userdata longitude="" customnodeid="" description="Участок розлива воды предусматривает фасовку природной питьевой воды, минеральной воды, безалкогольных напитков. Источниками водоснабжения являются собственные скважины. Подготовка воды включает в себя: очистку воды от механических примесей, УФ облучение, умегчение, озонирование." info="" author="" nodeid="node34" copyright="" source="" tags="====Агрохолдинг Белозорие-2" heading="0" title="Цех розлива воды" comment="" datetime="04.04.2023 13:25" latitude=""/>
-    <hotspots height="0" wordwrap="1" width="330">
-      <label enabled="1" height="0" bordercolor="0xaaff7f" borderradius="5" backgroundalpha="1" background="1" wordwrap="1" textcolor="0xffffff" border="1" textalpha="1" backgroundcolor="0x005500" width="330" borderalpha="1"/>
-      <polystyle mode="1" bordercolor="0x00aa00" backgroundalpha="0.0862745" handcursor="1" backgroundcolor="0x00aa00" borderalpha="1"/>
-      <hotspot description="" target="128.5/1.6/41.1" url="{node48}" id="Point01" title="Склад готовой продукции" pan="-224.97" skinid="22" tilt="-4.74"/>
-      <hotspot description="" target="-80.9/-9.6/70.0" url="{node40}" id="Point03" title="Назад в цех фасовки цельномолочной и кисломолочной продукции" pan="-42.64" skinid="2" tilt="0.7"/>
+    <userdata heading="0" author="" comment="" source="" description="Участок розлива воды предусматривает фасовку природной питьевой воды, минеральной воды, безалкогольных напитков. Источниками водоснабжения являются собственные скважины. Подготовка воды включает в себя: очистку воды от механических примесей, УФ облучение, умегчение, озонирование." datetime="04.04.2023 13:25" tags="====Агрохолдинг Белозорие-2" latitude="" title="Цех розлива воды" info="" copyright="" nodeid="node34" customnodeid="" longitude=""/>
+    <hotspots wordwrap="1" height="0" width="330">
+      <label bordercolor="0xaaff7f" backgroundcolor="0x005500" borderalpha="1" wordwrap="1" background="1" enabled="1" backgroundalpha="1" height="0" borderradius="5" width="330" textcolor="0xffffff" border="1" textalpha="1"/>
+      <polystyle bordercolor="0x00aa00" backgroundcolor="0x00aa00" borderalpha="1" backgroundalpha="0.0862745" mode="1" handcursor="1"/>
+      <hotspot id="Point03" description="" url="{node40}" tilt="0.7" title="Назад в цех фасовки цельномолочной и кисломолочной продукции" pan="-42.64" skinid="2" target="-80.9/-9.6/70.0"/>
     </hotspots>
     <media/>
-    <transition enabled="0" type="crossdissolve" softedge="0" zoomfov="20" zoomoutpause="1" zoomin="0" blendcolor="0x000000" zoomspeed="2" zoomout="0" blendtime="1"/>
-    <autorotate enabled="1" useanimation="0" nodefilter="" nodedelay="0.00" noderandom="1" returntohorizon="0.000" speed="0.020" delay="7.00" startloaded="0"/>
-    <animation syncanimationwithvideo="0" animsequence="Animation01" useinautorotation="0"/>
-    <control invertwheel="0" rubberband="0" lockedkeyboardzoom="0" contextprojections="0" speedwheel="1" invertcontrol="1" sensitivity="8" simulatemass="1" lockedmouse="0" lockedwheel="0" dblclickfullscreen="0" hideabout="1" lockedkeyboard="0" contextfullscreen="1"/>
+    <transition zoomout="0" type="crossdissolve" softedge="0" zoomafterinfov="90" zoomspeed="2" zoomoutpause="1" enabled="0" blendcolor="0x000000" blendtime="1" zoomfov="20" zoomafteroutfov="20" zoomin="0"/>
+    <autorotate useanimation="0" nodedelay="4.00" noderandom="0" speed="0.020" startloaded="0" enabled="1" delay="4.00" returntohorizon="0.000" nodefilter=""/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01"/>
+    <control sensitivity="8" rubberband="0" invertcontrol="1" contextfullscreen="1" lockedwheel="0" speedwheel="1" contextvr="1" lockedkeyboardzoom="0" invertwheel="0" dblclickfullscreen="0" contextprojections="0" simulatemass="1" lockedmouse="0" lockedkeyboard="0" hideabout="1"/>
   </panorama>
   <panorama id="node39" hideabout="1">
-    <input levelingpitch="0" height="3000" levelingroll="0" overlap="1" levelbias="0.400" leveltileurl="tiles/node39/cf_%c/l_%l/c_%x/tile_%y.jpg" leveltilesize="510" width="3000" levelbiashidpi="1.000">
-      <level height="3000" predecode="0" preload="0" width="3000"/>
-      <level height="1500" predecode="0" preload="0" width="1500"/>
-      <level height="750" predecode="0" preload="0" width="750"/>
-      <level height="375" predecode="1" preload="1" width="375"/>
-      <preview strip="1" color="0x808080"/>
+    <input tile1url="images/sRGB-2023-zavod2-5 Panorama_o_1.jpg" prev0url="images/sRGB-2023-zavod2-5 Panorama_o_preview_0.jpg" tile0url="images/sRGB-2023-zavod2-5 Panorama_o_0.jpg" levelingroll="0" prev3url="images/sRGB-2023-zavod2-5 Panorama_o_preview_3.jpg" tilescale="1.033333" tile2url="images/sRGB-2023-zavod2-5 Panorama_o_2.jpg" prev1url="images/sRGB-2023-zavod2-5 Panorama_o_preview_1.jpg" prev4url="images/sRGB-2023-zavod2-5 Panorama_o_preview_4.jpg" prev5url="images/sRGB-2023-zavod2-5 Panorama_o_preview_5.jpg" tile3url="images/sRGB-2023-zavod2-5 Panorama_o_3.jpg" tilesize="300" levelingpitch="0" tile4url="images/sRGB-2023-zavod2-5 Panorama_o_4.jpg" prev2url="images/sRGB-2023-zavod2-5 Panorama_o_preview_2.jpg" tile5url="images/sRGB-2023-zavod2-5 Panorama_o_5.jpg">
+      <preview color="0x808080"/>
     </input>
     <view pannorth="0" fovmode="0">
-      <start projection="4" fov="70" pan="0" tilt="0"/>
-      <flyin projection="9" fov="170" pan="0" tilt="-90"/>
-      <min pan="-131.85" tilt="-66.77" fovpixel="2"/>
-      <max scaletofit="1" fov="120" fovfisheye="360" pan="184.07" tilt="99.07" fovstereographic="270"/>
+      <start fov="70" projection="4" tilt="0" pan="0"/>
+      <flyin fov="170" projection="9" tilt="-90" pan="0"/>
+      <min tilt="-66.77" pan="-131.85" fovpixel="2"/>
+      <max fovfisheye="360" fov="120" tilt="99.07" pan="184.07" scaletofit="1" fovstereographic="270"/>
     </view>
-    <userdata longitude="" customnodeid="" description="Фасовка творога" info="" author="" nodeid="node39" copyright="" source="" tags="====Агрохолдинг Белозорие-2" heading="0" title="Фасовка творога" comment="" datetime="04.04.2023 13:59" latitude=""/>
-    <hotspots height="0" wordwrap="1" width="330">
-      <label enabled="1" height="0" bordercolor="0xaaff7f" borderradius="5" backgroundalpha="1" background="1" wordwrap="1" textcolor="0xffffff" border="1" textalpha="1" backgroundcolor="0x005500" width="330" borderalpha="1"/>
-      <polystyle mode="1" bordercolor="0x00aa00" backgroundalpha="0.0862745" handcursor="1" backgroundcolor="0x00aa00" borderalpha="1"/>
-      <hotspot description="" target="81.6/5.4/66.3" url="{node33}" id="Point01" title="Цех производства творога" pan="-94.09" skinid="2" tilt="-4.88"/>
-      <hotspot description="" target="-130.0/-3.1/70.0" url="{node40}" id="Point02" title="В цех фасовки цельно и кисломолочной продукции" pan="-118.69" skinid="22-r" tilt="5.77"/>
+    <userdata heading="0" author="" comment="" source="" description="Фасовка творога" datetime="04.04.2023 13:59" tags="====Агрохолдинг Белозорие-2" latitude="" title="Фасовка творога" info="" copyright="" nodeid="node39" customnodeid="" longitude=""/>
+    <hotspots wordwrap="1" height="0" width="330">
+      <label bordercolor="0xaaff7f" backgroundcolor="0x005500" borderalpha="1" wordwrap="1" background="1" enabled="1" backgroundalpha="1" height="0" borderradius="5" width="330" textcolor="0xffffff" border="1" textalpha="1"/>
+      <polystyle bordercolor="0x00aa00" backgroundcolor="0x00aa00" borderalpha="1" backgroundalpha="0.0862745" mode="1" handcursor="1"/>
+      <hotspot id="Point01" description="" url="{node33}" tilt="-4.88" title="Цех производства творога" pan="-94.09" skinid="2" target="81.6/5.4/66.3"/>
+      <hotspot id="Point02" description="" url="{node40}" tilt="5.77" title="В цех фасовки цельно и кисломолочной продукции" pan="-118.69" skinid="22-r" target="-130.0/-3.1/70.0"/>
     </hotspots>
     <media/>
-    <transition enabled="0" type="crossdissolve" softedge="0" zoomfov="20" zoomoutpause="1" zoomin="0" blendcolor="0x000000" zoomspeed="2" zoomout="0" blendtime="1"/>
-    <autorotate enabled="1" useanimation="0" nodefilter="" nodedelay="0.00" noderandom="1" returntohorizon="0.000" speed="0.020" delay="7.00" startloaded="0"/>
-    <animation syncanimationwithvideo="0" animsequence="Animation01" useinautorotation="0"/>
-    <control invertwheel="0" rubberband="0" lockedkeyboardzoom="0" contextprojections="0" speedwheel="1" invertcontrol="1" sensitivity="8" simulatemass="1" lockedmouse="0" lockedwheel="0" dblclickfullscreen="0" hideabout="1" lockedkeyboard="0" contextfullscreen="1"/>
+    <transition zoomout="0" type="crossdissolve" softedge="0" zoomafterinfov="90" zoomspeed="2" zoomoutpause="1" enabled="0" blendcolor="0x000000" blendtime="1" zoomfov="20" zoomafteroutfov="20" zoomin="0"/>
+    <autorotate useanimation="0" nodedelay="4.00" noderandom="0" speed="0.020" startloaded="0" enabled="1" delay="4.00" returntohorizon="0.000" nodefilter=""/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01"/>
+    <control sensitivity="8" rubberband="0" invertcontrol="1" contextfullscreen="1" lockedwheel="0" speedwheel="1" contextvr="1" lockedkeyboardzoom="0" invertwheel="0" dblclickfullscreen="0" contextprojections="0" simulatemass="1" lockedmouse="0" lockedkeyboard="0" hideabout="1"/>
   </panorama>
   <panorama id="node33" hideabout="1">
-    <input levelingpitch="0" height="3050" levelingroll="0" overlap="1" levelbias="0.400" leveltileurl="tiles/node33/cf_%c/l_%l/c_%x/tile_%y.jpg" leveltilesize="510" width="3050" levelbiashidpi="1.000">
-      <level height="3050" predecode="0" preload="0" width="3050"/>
-      <level height="1525" predecode="0" preload="0" width="1525"/>
-      <level height="762" predecode="0" preload="0" width="762"/>
-      <level height="381" predecode="1" preload="1" width="381"/>
-      <preview strip="1" color="0x808080"/>
+    <input tile1url="images/sRGB-2023-zavod2-1 Panorama (2)_o_1.jpg" prev0url="images/sRGB-2023-zavod2-1 Panorama (2)_o_preview_0.jpg" tile0url="images/sRGB-2023-zavod2-1 Panorama (2)_o_0.jpg" levelingroll="0" prev3url="images/sRGB-2023-zavod2-1 Panorama (2)_o_preview_3.jpg" tilescale="1.033333" tile2url="images/sRGB-2023-zavod2-1 Panorama (2)_o_2.jpg" prev1url="images/sRGB-2023-zavod2-1 Panorama (2)_o_preview_1.jpg" prev4url="images/sRGB-2023-zavod2-1 Panorama (2)_o_preview_4.jpg" prev5url="images/sRGB-2023-zavod2-1 Panorama (2)_o_preview_5.jpg" tile3url="images/sRGB-2023-zavod2-1 Panorama (2)_o_3.jpg" tilesize="300" levelingpitch="0" tile4url="images/sRGB-2023-zavod2-1 Panorama (2)_o_4.jpg" prev2url="images/sRGB-2023-zavod2-1 Panorama (2)_o_preview_2.jpg" tile5url="images/sRGB-2023-zavod2-1 Panorama (2)_o_5.jpg">
+      <preview color="0x808080"/>
     </input>
     <view pannorth="0" fovmode="0">
-      <start projection="4" fov="70" pan="0" tilt="0"/>
-      <flyin projection="9" fov="170" pan="0" tilt="-90"/>
-      <min pan="0" tilt="-68.86" fovpixel="2"/>
-      <max scaletofit="1" fov="120" fovfisheye="360" pan="360" tilt="90" fovstereographic="270"/>
+      <start fov="70" projection="4" tilt="0" pan="0"/>
+      <flyin fov="170" projection="9" tilt="-90" pan="0"/>
+      <min tilt="-68.86" pan="0" fovpixel="2"/>
+      <max fovfisheye="360" fov="120" tilt="90" pan="360" scaletofit="1" fovstereographic="270"/>
     </view>
-    <userdata longitude="" customnodeid="" description="Автоматизированная линия производства творога. Процесс производства творога происходит в закрытом потоке. Способ производства творога классическийзакрытом потоке. Способ производства творога классический" info="" author="" nodeid="node33" copyright="" source="" tags="====Агрохолдинг Белозорие-2" heading="0" title="Цех производства творога" comment="" datetime="04.04.2023 12:44" latitude=""/>
-    <hotspots height="0" wordwrap="1" width="330">
-      <label enabled="1" height="0" bordercolor="0xaaff7f" borderradius="5" backgroundalpha="1" background="1" wordwrap="1" textcolor="0xffffff" border="1" textalpha="1" backgroundcolor="0x005500" width="330" borderalpha="1"/>
-      <polystyle mode="1" bordercolor="0x00aa00" backgroundalpha="0.0862745" handcursor="1" backgroundcolor="0x00aa00" borderalpha="1"/>
-      <hotspot description="" target="-132.6/-24.1/83.7" url="{node36}" id="Point01" title="Линия производства творога" pan="-280.21" skinid="22" tilt="26.49"/>
-      <hotspot description="" target="-24.8/-1.4/77.0" url="{node39}" id="Point02" title="Фасовка &lt;br>творога" pan="-5.24" skinid="22" tilt="4.13"/>
-      <hotspot description="Назад в аппаратный цех" target="-86.3/-0.1/70.0" url="{node38}" id="Point03" title="Назад в аппаратный цех" pan="-183.13" skinid="22" tilt="2.64"/>
+    <userdata heading="0" author="" comment="" source="" description="Автоматизированная линия производства творога. Процесс производства творога происходит в закрытом потоке. Способ производства творога классическийзакрытом потоке. Способ производства творога классический" datetime="04.04.2023 12:44" tags="====Агрохолдинг Белозорие-2" latitude="" title="Цех производства творога" info="" copyright="" nodeid="node33" customnodeid="" longitude=""/>
+    <hotspots wordwrap="1" height="0" width="330">
+      <label bordercolor="0xaaff7f" backgroundcolor="0x005500" borderalpha="1" wordwrap="1" background="1" enabled="1" backgroundalpha="1" height="0" borderradius="5" width="330" textcolor="0xffffff" border="1" textalpha="1"/>
+      <polystyle bordercolor="0x00aa00" backgroundcolor="0x00aa00" borderalpha="1" backgroundalpha="0.0862745" mode="1" handcursor="1"/>
+      <hotspot id="Point01" description="" url="{node36}" tilt="26.49" title="Линия производства творога" pan="-280.21" skinid="22" target="-132.6/-24.1/83.7"/>
+      <hotspot id="Point02" description="" url="{node39}" tilt="4.13" title="Фасовка &lt;br>творога" pan="-5.24" skinid="22" target="-24.8/-1.4/77.0"/>
+      <hotspot id="Point03" description="Назад в аппаратный цех" url="{node38}" tilt="2.64" title="Назад в аппаратный цех" pan="-183.13" skinid="22" target="-86.3/-0.1/70.0"/>
     </hotspots>
     <media/>
-    <transition enabled="0" type="crossdissolve" softedge="0" zoomfov="20" zoomoutpause="1" zoomin="0" blendcolor="0x000000" zoomspeed="2" zoomout="0" blendtime="1"/>
-    <autorotate enabled="1" useanimation="0" nodefilter="" nodedelay="0.00" noderandom="1" returntohorizon="0.000" speed="0.020" delay="7.00" startloaded="0"/>
-    <animation syncanimationwithvideo="0" animsequence="Animation01" useinautorotation="0"/>
-    <control invertwheel="0" rubberband="0" lockedkeyboardzoom="0" contextprojections="0" speedwheel="1" invertcontrol="1" sensitivity="8" simulatemass="1" lockedmouse="0" lockedwheel="0" dblclickfullscreen="0" hideabout="1" lockedkeyboard="0" contextfullscreen="1"/>
+    <transition zoomout="0" type="crossdissolve" softedge="0" zoomafterinfov="90" zoomspeed="2" zoomoutpause="1" enabled="0" blendcolor="0x000000" blendtime="1" zoomfov="20" zoomafteroutfov="20" zoomin="0"/>
+    <autorotate useanimation="0" nodedelay="4.00" noderandom="0" speed="0.020" startloaded="0" enabled="1" delay="4.00" returntohorizon="0.000" nodefilter=""/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01"/>
+    <control sensitivity="8" rubberband="0" invertcontrol="1" contextfullscreen="1" lockedwheel="0" speedwheel="1" contextvr="1" lockedkeyboardzoom="0" invertwheel="0" dblclickfullscreen="0" contextprojections="0" simulatemass="1" lockedmouse="0" lockedkeyboard="0" hideabout="1"/>
   </panorama>
   <panorama id="node36" hideabout="1">
-    <input levelingpitch="0" height="3000" levelingroll="0" overlap="1" levelbias="0.400" leveltileurl="tiles/node36/cf_%c/l_%l/c_%x/tile_%y.jpg" leveltilesize="510" width="3000" levelbiashidpi="1.000">
-      <level height="3000" predecode="0" preload="0" width="3000"/>
-      <level height="1500" predecode="0" preload="0" width="1500"/>
-      <level height="750" predecode="0" preload="0" width="750"/>
-      <level height="375" predecode="1" preload="1" width="375"/>
-      <preview strip="1" color="0x808080"/>
+    <input tile1url="images/sRGB-2023-zavod2-2 Panorama_o_1.jpg" prev0url="images/sRGB-2023-zavod2-2 Panorama_o_preview_0.jpg" tile0url="images/sRGB-2023-zavod2-2 Panorama_o_0.jpg" levelingroll="0" prev3url="images/sRGB-2023-zavod2-2 Panorama_o_preview_3.jpg" tilescale="1.033333" tile2url="images/sRGB-2023-zavod2-2 Panorama_o_2.jpg" prev1url="images/sRGB-2023-zavod2-2 Panorama_o_preview_1.jpg" prev4url="images/sRGB-2023-zavod2-2 Panorama_o_preview_4.jpg" prev5url="images/sRGB-2023-zavod2-2 Panorama_o_preview_5.jpg" tile3url="images/sRGB-2023-zavod2-2 Panorama_o_3.jpg" tilesize="300" levelingpitch="0" tile4url="images/sRGB-2023-zavod2-2 Panorama_o_4.jpg" prev2url="images/sRGB-2023-zavod2-2 Panorama_o_preview_2.jpg" tile5url="images/sRGB-2023-zavod2-2 Panorama_o_5.jpg">
+      <preview color="0x808080"/>
     </input>
     <view pannorth="0" fovmode="0">
-      <start projection="4" fov="70" pan="0" tilt="0"/>
-      <flyin projection="9" fov="170" pan="0" tilt="-90"/>
-      <min pan="0" tilt="-65.95" fovpixel="2"/>
-      <max scaletofit="1" fov="120" fovfisheye="360" pan="360" tilt="90" fovstereographic="270"/>
+      <start fov="70" projection="4" tilt="0" pan="0"/>
+      <flyin fov="170" projection="9" tilt="-90" pan="0"/>
+      <min tilt="-65.95" pan="0" fovpixel="2"/>
+      <max fovfisheye="360" fov="120" tilt="90" pan="360" scaletofit="1" fovstereographic="270"/>
     </view>
-    <userdata longitude="" customnodeid="" description="Автоматизированная линия производства творога. Процесс производства творога происходит в закрытом потоке. Способ производства творога классическийзакрытом потоке. Способ производства творога классический" info="" author="" nodeid="node36" copyright="" source="" tags="====Агрохолдинг Белозорие-2" heading="0" title="Линия производсства творога" comment="" datetime="04.04.2023 12:49" latitude=""/>
-    <hotspots height="0" wordwrap="1" width="330">
-      <label enabled="1" height="0" bordercolor="0xaaff7f" borderradius="5" backgroundalpha="1" background="1" wordwrap="1" textcolor="0xffffff" border="1" textalpha="1" backgroundcolor="0x005500" width="330" borderalpha="1"/>
-      <polystyle mode="1" bordercolor="0x00aa00" backgroundalpha="0.0862745" handcursor="1" backgroundcolor="0x00aa00" borderalpha="1"/>
-      <hotspot description="" target="" url="{node33}" id="Point01" title="Цех производства творога" pan="-124.6" skinid="22" tilt="-28.56"/>
+    <userdata heading="0" author="" comment="" source="" description="Автоматизированная линия производства творога. Процесс производства творога происходит в закрытом потоке. Способ производства творога классическийзакрытом потоке. Способ производства творога классический" datetime="04.04.2023 12:49" tags="====Агрохолдинг Белозорие-2" latitude="" title="Линия производсства творога" info="" copyright="" nodeid="node36" customnodeid="" longitude=""/>
+    <hotspots wordwrap="1" height="0" width="330">
+      <label bordercolor="0xaaff7f" backgroundcolor="0x005500" borderalpha="1" wordwrap="1" background="1" enabled="1" backgroundalpha="1" height="0" borderradius="5" width="330" textcolor="0xffffff" border="1" textalpha="1"/>
+      <polystyle bordercolor="0x00aa00" backgroundcolor="0x00aa00" borderalpha="1" backgroundalpha="0.0862745" mode="1" handcursor="1"/>
+      <hotspot id="Point01" description="" url="{node33}" tilt="-28.56" title="Цех производства творога" pan="-124.6" skinid="22" target=""/>
     </hotspots>
     <media/>
-    <transition enabled="0" type="crossdissolve" softedge="0" zoomfov="20" zoomoutpause="1" zoomin="0" blendcolor="0x000000" zoomspeed="2" zoomout="0" blendtime="1"/>
-    <autorotate enabled="1" useanimation="0" nodefilter="" nodedelay="0.00" noderandom="1" returntohorizon="0.000" speed="0.020" delay="7.00" startloaded="0"/>
-    <animation syncanimationwithvideo="0" animsequence="Animation01" useinautorotation="0"/>
-    <control invertwheel="0" rubberband="0" lockedkeyboardzoom="0" contextprojections="0" speedwheel="1" invertcontrol="1" sensitivity="8" simulatemass="1" lockedmouse="0" lockedwheel="0" dblclickfullscreen="0" hideabout="1" lockedkeyboard="0" contextfullscreen="1"/>
+    <transition zoomout="0" type="crossdissolve" softedge="0" zoomafterinfov="90" zoomspeed="2" zoomoutpause="1" enabled="0" blendcolor="0x000000" blendtime="1" zoomfov="20" zoomafteroutfov="20" zoomin="0"/>
+    <autorotate useanimation="0" nodedelay="4.00" noderandom="0" speed="0.020" startloaded="0" enabled="1" delay="4.00" returntohorizon="0.000" nodefilter=""/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01"/>
+    <control sensitivity="8" rubberband="0" invertcontrol="1" contextfullscreen="1" lockedwheel="0" speedwheel="1" contextvr="1" lockedkeyboardzoom="0" invertwheel="0" dblclickfullscreen="0" contextprojections="0" simulatemass="1" lockedmouse="0" lockedkeyboard="0" hideabout="1"/>
   </panorama>
   <panorama id="node26" hideabout="1">
-    <input levelingpitch="0" height="3000" levelingroll="0" overlap="1" levelbias="0.400" leveltileurl="tiles/node26/cf_%c/l_%l/c_%x/tile_%y.jpg" leveltilesize="510" width="3000" levelbiashidpi="1.000">
-      <level height="3000" predecode="0" preload="0" width="3000"/>
-      <level height="1500" predecode="0" preload="0" width="1500"/>
-      <level height="750" predecode="0" preload="0" width="750"/>
-      <level height="375" predecode="1" preload="1" width="375"/>
-      <preview strip="1" color="0x808080"/>
+    <input tile1url="images/05-СИНЯЯ-ферма--1_equi_o_1.jpg" prev0url="images/05-СИНЯЯ-ферма--1_equi_o_preview_0.jpg" tile0url="images/05-СИНЯЯ-ферма--1_equi_o_0.jpg" levelingroll="0" prev3url="images/05-СИНЯЯ-ферма--1_equi_o_preview_3.jpg" tilescale="1.033333" tile2url="images/05-СИНЯЯ-ферма--1_equi_o_2.jpg" prev1url="images/05-СИНЯЯ-ферма--1_equi_o_preview_1.jpg" prev4url="images/05-СИНЯЯ-ферма--1_equi_o_preview_4.jpg" prev5url="images/05-СИНЯЯ-ферма--1_equi_o_preview_5.jpg" tile3url="images/05-СИНЯЯ-ферма--1_equi_o_3.jpg" tilesize="300" levelingpitch="0" tile4url="images/05-СИНЯЯ-ферма--1_equi_o_4.jpg" prev2url="images/05-СИНЯЯ-ферма--1_equi_o_preview_2.jpg" tile5url="images/05-СИНЯЯ-ферма--1_equi_o_5.jpg">
+      <preview color="0x808080"/>
     </input>
     <view pannorth="0" fovmode="0">
-      <start projection="4" fov="70" pan="0" tilt="0"/>
-      <flyin projection="9" fov="170" pan="0" tilt="-90"/>
-      <min pan="0" tilt="-90" fovpixel="2"/>
-      <max scaletofit="1" fov="120" fovfisheye="360" pan="360" tilt="90" fovstereographic="270"/>
+      <start fov="70" projection="4" tilt="0" pan="0"/>
+      <flyin fov="170" projection="9" tilt="-90" pan="0"/>
+      <min tilt="-90" pan="0" fovpixel="2"/>
+      <max fovfisheye="360" fov="120" tilt="90" pan="360" scaletofit="1" fovstereographic="270"/>
     </view>
-    <userdata longitude="" customnodeid="" description="Вид на двор №1 , АО &quot;Важское&quot;, Архангельская область, село Благовещенское." info="" author="" nodeid="node26" copyright="" source="" tags="====Агрохолдинг Белозорие" heading="0" title="Вид на двор №1 " comment="" datetime="2023:03:19 09:01:15" latitude=""/>
-    <hotspots height="0" wordwrap="1" width="330">
-      <label enabled="1" height="0" bordercolor="0xaaff7f" borderradius="5" backgroundalpha="1" background="1" wordwrap="1" textcolor="0xffffff" border="1" textalpha="1" backgroundcolor="0x005500" width="330" borderalpha="1"/>
-      <polystyle mode="1" bordercolor="0x00aa00" backgroundalpha="0.0862745" handcursor="1" backgroundcolor="0x00aa00" borderalpha="1"/>
-      <hotspot description="" target="45.9595/-0.208637/98.9039" url="{node25}" id="Point01" title="Отгрузка молока" pan="-59.32" skinid="2" tilt="1.59"/>
-      <hotspot description="" target="174.6/0.4/70.0" url="{node27}" id="Point02" title="Двор №1" pan="-1.37" skinid="2" tilt="0.82"/>
-      <hotspot description="" target="118.8/-1.6/70.0" url="{node18}" id="Point03" title="На завод в Архангельск" pan="-266.12" skinid="2" tilt="4.67"/>
-      <hotspot description="" target="-12.4/5.0/70.0" url="{node31}" id="Point04" title="Вид на двор №2" pan="-99.04" skinid="2" tilt="3.26"/>
+    <userdata heading="0" author="" comment="" source="" description="Вид на двор №1 , АО &quot;Важское&quot;, Архангельская область, село Благовещенское." datetime="2023:03:19 09:01:15" tags="====Агрохолдинг Белозорие" latitude="" title="Вид на двор №1 " info="" copyright="" nodeid="node26" customnodeid="" longitude=""/>
+    <hotspots wordwrap="1" height="0" width="330">
+      <label bordercolor="0xaaff7f" backgroundcolor="0x005500" borderalpha="1" wordwrap="1" background="1" enabled="1" backgroundalpha="1" height="0" borderradius="5" width="330" textcolor="0xffffff" border="1" textalpha="1"/>
+      <polystyle bordercolor="0x00aa00" backgroundcolor="0x00aa00" borderalpha="1" backgroundalpha="0.0862745" mode="1" handcursor="1"/>
+      <hotspot id="Point01" description="" url="{node25}" tilt="1.59" title="Отгрузка молока" pan="-59.32" skinid="2" target="45.9595/-0.208637/98.9039"/>
+      <hotspot id="Point02" description="" url="{node27}" tilt="0.82" title="Двор №1" pan="-1.37" skinid="2" target="174.6/0.4/70.0"/>
+      <hotspot id="Point03" description="" url="{node18}" tilt="4.67" title="На завод в Архангельск" pan="-266.12" skinid="2" target="118.8/-1.6/70.0"/>
+      <hotspot id="Point04" description="" url="{node31}" tilt="3.26" title="Вид на двор №2" pan="-99.04" skinid="2" target="-12.4/5.0/70.0"/>
     </hotspots>
     <media/>
-    <transition enabled="0" type="crossdissolve" softedge="0" zoomfov="20" zoomoutpause="1" zoomin="0" blendcolor="0x000000" zoomspeed="2" zoomout="0" blendtime="1"/>
-    <autorotate enabled="1" useanimation="0" nodefilter="" nodedelay="0.00" noderandom="1" returntohorizon="0.000" speed="0.020" delay="7.00" startloaded="0"/>
-    <animation syncanimationwithvideo="0" animsequence="Animation01" useinautorotation="0"/>
-    <control invertwheel="0" rubberband="0" lockedkeyboardzoom="0" contextprojections="0" speedwheel="1" invertcontrol="1" sensitivity="8" simulatemass="1" lockedmouse="0" lockedwheel="0" dblclickfullscreen="0" hideabout="1" lockedkeyboard="0" contextfullscreen="1"/>
+    <transition zoomout="0" type="crossdissolve" softedge="0" zoomafterinfov="90" zoomspeed="2" zoomoutpause="1" enabled="0" blendcolor="0x000000" blendtime="1" zoomfov="20" zoomafteroutfov="20" zoomin="0"/>
+    <autorotate useanimation="0" nodedelay="4.00" noderandom="0" speed="0.020" startloaded="0" enabled="1" delay="4.00" returntohorizon="0.000" nodefilter=""/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01"/>
+    <control sensitivity="8" rubberband="0" invertcontrol="1" contextfullscreen="1" lockedwheel="0" speedwheel="1" contextvr="1" lockedkeyboardzoom="0" invertwheel="0" dblclickfullscreen="0" contextprojections="0" simulatemass="1" lockedmouse="0" lockedkeyboard="0" hideabout="1"/>
   </panorama>
   <panorama id="node27" hideabout="1">
-    <input levelingpitch="0" height="3250" levelingroll="0" overlap="1" levelbias="0.400" leveltileurl="tiles/node27/cf_%c/l_%l/c_%x/tile_%y.jpg" leveltilesize="510" width="3250" levelbiashidpi="1.000">
-      <level height="3250" predecode="0" preload="0" width="3250"/>
-      <level height="1625" predecode="0" preload="0" width="1625"/>
-      <level height="812" predecode="0" preload="0" width="812"/>
-      <level height="406" predecode="1" preload="1" width="406"/>
-      <preview strip="1" color="0x808080"/>
+    <input tile1url="images/02-КОРОВНИК-1Ъ-pano_o_1.jpg" prev0url="images/02-КОРОВНИК-1Ъ-pano_o_preview_0.jpg" tile0url="images/02-КОРОВНИК-1Ъ-pano_o_0.jpg" levelingroll="0" prev3url="images/02-КОРОВНИК-1Ъ-pano_o_preview_3.jpg" tilescale="1.033333" tile2url="images/02-КОРОВНИК-1Ъ-pano_o_2.jpg" prev1url="images/02-КОРОВНИК-1Ъ-pano_o_preview_1.jpg" prev4url="images/02-КОРОВНИК-1Ъ-pano_o_preview_4.jpg" prev5url="images/02-КОРОВНИК-1Ъ-pano_o_preview_5.jpg" tile3url="images/02-КОРОВНИК-1Ъ-pano_o_3.jpg" tilesize="300" levelingpitch="0" tile4url="images/02-КОРОВНИК-1Ъ-pano_o_4.jpg" prev2url="images/02-КОРОВНИК-1Ъ-pano_o_preview_2.jpg" tile5url="images/02-КОРОВНИК-1Ъ-pano_o_5.jpg">
+      <preview color="0x808080"/>
     </input>
     <view pannorth="0" fovmode="0">
-      <start projection="4" fov="70" pan="0" tilt="0"/>
-      <flyin projection="9" fov="170" pan="0" tilt="-90"/>
-      <min pan="0" tilt="-90" fovpixel="2"/>
-      <max scaletofit="1" fov="120" fovfisheye="360" pan="360" tilt="90" fovstereographic="270"/>
+      <start fov="70" projection="4" tilt="0" pan="0"/>
+      <flyin fov="170" projection="9" tilt="-90" pan="0"/>
+      <min tilt="-90" pan="0" fovpixel="2"/>
+      <max fovfisheye="360" fov="120" tilt="90" pan="360" scaletofit="1" fovstereographic="270"/>
     </view>
-    <userdata longitude="" customnodeid="" description="АО &quot;Важское&quot;, Архангельская область, село Благовещенское." info="" author="" nodeid="node27" copyright="" source="" tags="====Агрохолдинг Белозорие" heading="0" title="Двор №1" comment="" datetime="2023:03:20 22:02:00" latitude=""/>
-    <hotspots height="0" wordwrap="1" width="330">
-      <label enabled="1" height="0" bordercolor="0xaaff7f" borderradius="5" backgroundalpha="1" background="1" wordwrap="1" textcolor="0xffffff" border="1" textalpha="1" backgroundcolor="0x005500" width="330" borderalpha="1"/>
-      <polystyle mode="1" bordercolor="0x00aa00" backgroundalpha="0.0862745" handcursor="1" backgroundcolor="0x00aa00" borderalpha="1"/>
-      <hotspot description="" target="31.6/-36.5/39.8" url="{node29}" id="Point01" title="Ясли" pan="-84.95" skinid="22" tilt="4.28"/>
-      <hotspot description="" target="0.3/5.0/70.0" url="{node26}" id="Point03" title="Назад, на улицу" pan="-3.58" skinid="2" tilt="3.38"/>
-      <hotspot description="" target="_blank" url="" id="Point02" title="Робот-дояр. Видео" pan="-208.01" skinid="video-2" tilt="2.89"/>
-      <polyhotspot description="Сочетание лучших качеств системы добровольного доения DeLaval VMS™ V300 и возможности автоматически определять стельность и охоту у коров во время доения с помощью технологии DeLaval RePro™ позволяет:&#xa;&#xa; Доить каждую корову в соответствии с ее потенциалом&#xa; Автоматически проверять их стельность&#xa; Определять скрытую охоту&#xa; Способствует увеличению количества молока за час вложенного труда&#xa;&#xa;https://www.youtube.com/watch?v=NLFZp9fRW6c&#xa;&#xa;&#xa;&#xa;" target="_blank" url="" id="Poly01" title="Сочетание лучших качеств системы добровольного доения DeLaval VMS™ V300 и возможности автоматически определять стельность и охоту у коров во время доения с помощью технологии DeLaval RePro™ позволяет:&#xa;&#xa; Доить каждую корову в соответствии с ее потенциалом&#xa; Автоматически проверять их стельность&#xa; Определять скрытую охоту&#xa; Способствует увеличению количества молока за час вложенного труда">
+    <userdata heading="0" author="" comment="" source="" description="АО &quot;Важское&quot;, Архангельская область, село Благовещенское." datetime="2023:03:20 22:02:00" tags="====Агрохолдинг Белозорие" latitude="" title="Двор №1" info="" copyright="" nodeid="node27" customnodeid="" longitude=""/>
+    <hotspots wordwrap="1" height="0" width="330">
+      <label bordercolor="0xaaff7f" backgroundcolor="0x005500" borderalpha="1" wordwrap="1" background="1" enabled="1" backgroundalpha="1" height="0" borderradius="5" width="330" textcolor="0xffffff" border="1" textalpha="1"/>
+      <polystyle bordercolor="0x00aa00" backgroundcolor="0x00aa00" borderalpha="1" backgroundalpha="0.0862745" mode="1" handcursor="1"/>
+      <hotspot id="Point01" description="" url="{node29}" tilt="4.28" title="Ясли" pan="-84.95" skinid="22" target="31.6/-36.5/39.8"/>
+      <hotspot id="Point03" description="" url="{node26}" tilt="3.38" title="Назад, на улицу" pan="-3.58" skinid="2" target="0.3/5.0/70.0"/>
+      <hotspot id="Point02" description="" url="" tilt="2.89" title="Робот-дояр. Видео" pan="-208.01" skinid="video-2" target="_blank"/>
+      <polyhotspot id="Poly01" description="Сочетание лучших качеств системы добровольного доения DeLaval VMS™ V300 и возможности автоматически определять стельность и охоту у коров во время доения с помощью технологии DeLaval RePro™ позволяет:&#xa;&#xa; Доить каждую корову в соответствии с ее потенциалом&#xa; Автоматически проверять их стельность&#xa; Определять скрытую охоту&#xa; Способствует увеличению количества молока за час вложенного труда&#xa;&#xa;https://www.youtube.com/watch?v=NLFZp9fRW6c&#xa;&#xa;&#xa;&#xa;" url="" title="Сочетание лучших качеств системы добровольного доения DeLaval VMS™ V300 и возможности автоматически определять стельность и охоту у коров во время доения с помощью технологии DeLaval RePro™ позволяет:&#xa;&#xa; Доить каждую корову в соответствии с ее потенциалом&#xa; Автоматически проверять их стельность&#xa; Определять скрытую охоту&#xa; Способствует увеличению количества молока за час вложенного труда" target="_blank">
         <polystring>-202.21/4.47|-208.3/5.37|-212/5.42|-213.29/5|-213.35/2.69|-218.04/2.72|-222.22/2.26|-222.21/-1.32|-218.29/-1.71|-211.64/-2.28|-207.62/-2.29|-202.74/-1.96|-202.18/-1.53</polystring>
       </polyhotspot>
     </hotspots>
     <media/>
-    <transition enabled="0" type="crossdissolve" softedge="0" zoomfov="20" zoomoutpause="1" zoomin="0" blendcolor="0x000000" zoomspeed="2" zoomout="0" blendtime="1"/>
-    <autorotate enabled="1" useanimation="0" nodefilter="" nodedelay="0.00" noderandom="1" returntohorizon="0.000" speed="0.020" delay="7.00" startloaded="0"/>
-    <animation syncanimationwithvideo="0" animsequence="Animation01" useinautorotation="0"/>
-    <control invertwheel="0" rubberband="0" lockedkeyboardzoom="0" contextprojections="0" speedwheel="1" invertcontrol="1" sensitivity="8" simulatemass="1" lockedmouse="0" lockedwheel="0" dblclickfullscreen="0" hideabout="1" lockedkeyboard="0" contextfullscreen="1"/>
+    <transition zoomout="0" type="crossdissolve" softedge="0" zoomafterinfov="90" zoomspeed="2" zoomoutpause="1" enabled="0" blendcolor="0x000000" blendtime="1" zoomfov="20" zoomafteroutfov="20" zoomin="0"/>
+    <autorotate useanimation="0" nodedelay="4.00" noderandom="0" speed="0.020" startloaded="0" enabled="1" delay="4.00" returntohorizon="0.000" nodefilter=""/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01"/>
+    <control sensitivity="8" rubberband="0" invertcontrol="1" contextfullscreen="1" lockedwheel="0" speedwheel="1" contextvr="1" lockedkeyboardzoom="0" invertwheel="0" dblclickfullscreen="0" contextprojections="0" simulatemass="1" lockedmouse="0" lockedkeyboard="0" hideabout="1"/>
   </panorama>
   <panorama id="node29" hideabout="1">
-    <input levelingpitch="0" height="3000" levelingroll="0" overlap="1" levelbias="0.400" leveltileurl="tiles/node29/cf_%c/l_%l/c_%x/tile_%y.jpg" leveltilesize="510" width="3000" levelbiashidpi="1.000">
-      <level height="3000" predecode="0" preload="0" width="3000"/>
-      <level height="1500" predecode="0" preload="0" width="1500"/>
-      <level height="750" predecode="0" preload="0" width="750"/>
-      <level height="375" predecode="1" preload="1" width="375"/>
-      <preview strip="1" color="0x808080"/>
+    <input tile1url="images/01-ТЕЛЯТА-Panorama_o_1.jpg" prev0url="images/01-ТЕЛЯТА-Panorama_o_preview_0.jpg" tile0url="images/01-ТЕЛЯТА-Panorama_o_0.jpg" levelingroll="0" prev3url="images/01-ТЕЛЯТА-Panorama_o_preview_3.jpg" tilescale="1.033333" tile2url="images/01-ТЕЛЯТА-Panorama_o_2.jpg" prev1url="images/01-ТЕЛЯТА-Panorama_o_preview_1.jpg" prev4url="images/01-ТЕЛЯТА-Panorama_o_preview_4.jpg" prev5url="images/01-ТЕЛЯТА-Panorama_o_preview_5.jpg" tile3url="images/01-ТЕЛЯТА-Panorama_o_3.jpg" tilesize="300" levelingpitch="0" tile4url="images/01-ТЕЛЯТА-Panorama_o_4.jpg" prev2url="images/01-ТЕЛЯТА-Panorama_o_preview_2.jpg" tile5url="images/01-ТЕЛЯТА-Panorama_o_5.jpg">
+      <preview color="0x808080"/>
     </input>
     <view pannorth="0" fovmode="0">
-      <start projection="4" fov="70" pan="0" tilt="0"/>
-      <flyin projection="9" fov="170" pan="0" tilt="-90"/>
-      <min pan="0" tilt="-90" fovpixel="2"/>
-      <max scaletofit="1" fov="120" fovfisheye="360" pan="360" tilt="90" fovstereographic="270"/>
+      <start fov="70" projection="4" tilt="0" pan="0"/>
+      <flyin fov="170" projection="9" tilt="-90" pan="0"/>
+      <min tilt="-90" pan="0" fovpixel="2"/>
+      <max fovfisheye="360" fov="120" tilt="90" pan="360" scaletofit="1" fovstereographic="270"/>
     </view>
-    <userdata longitude="" customnodeid="" description="АО &quot;Важское&quot;, Архангельская область, село Благовещенское." info="" author="" nodeid="node29" copyright="" source="" tags="====Агрохолдинг Белозорие" heading="0" title="Ясли телят" comment="" datetime="" latitude=""/>
-    <hotspots height="0" wordwrap="1" width="330">
-      <label enabled="1" height="0" bordercolor="0xaaff7f" borderradius="5" backgroundalpha="1" background="1" wordwrap="1" textcolor="0xffffff" border="1" textalpha="1" backgroundcolor="0x005500" width="330" borderalpha="1"/>
-      <polystyle mode="1" bordercolor="0x00aa00" backgroundalpha="0.0862745" handcursor="1" backgroundcolor="0x00aa00" borderalpha="1"/>
-      <hotspot description="" target="86.3/3.7/70.0" url="{node27}" id="Point01" title="Назад" pan="39.22" skinid="22" tilt="-2.7"/>
+    <userdata heading="0" author="" comment="" source="" description="АО &quot;Важское&quot;, Архангельская область, село Благовещенское." datetime="" tags="====Агрохолдинг Белозорие" latitude="" title="Ясли телят" info="" copyright="" nodeid="node29" customnodeid="" longitude=""/>
+    <hotspots wordwrap="1" height="0" width="330">
+      <label bordercolor="0xaaff7f" backgroundcolor="0x005500" borderalpha="1" wordwrap="1" background="1" enabled="1" backgroundalpha="1" height="0" borderradius="5" width="330" textcolor="0xffffff" border="1" textalpha="1"/>
+      <polystyle bordercolor="0x00aa00" backgroundcolor="0x00aa00" borderalpha="1" backgroundalpha="0.0862745" mode="1" handcursor="1"/>
+      <hotspot id="Point01" description="" url="{node27}" tilt="-2.7" title="Назад" pan="39.22" skinid="22" target="86.3/3.7/70.0"/>
     </hotspots>
     <media/>
-    <transition enabled="0" type="crossdissolve" softedge="0" zoomfov="20" zoomoutpause="1" zoomin="0" blendcolor="0x000000" zoomspeed="2" zoomout="0" blendtime="1"/>
-    <autorotate enabled="1" useanimation="0" nodefilter="" nodedelay="0.00" noderandom="1" returntohorizon="0.000" speed="0.020" delay="7.00" startloaded="0"/>
-    <animation syncanimationwithvideo="0" animsequence="Animation01" useinautorotation="0"/>
-    <control invertwheel="0" rubberband="0" lockedkeyboardzoom="0" contextprojections="0" speedwheel="1" invertcontrol="1" sensitivity="8" simulatemass="1" lockedmouse="0" lockedwheel="0" dblclickfullscreen="0" hideabout="1" lockedkeyboard="0" contextfullscreen="1"/>
+    <transition zoomout="0" type="crossdissolve" softedge="0" zoomafterinfov="90" zoomspeed="2" zoomoutpause="1" enabled="0" blendcolor="0x000000" blendtime="1" zoomfov="20" zoomafteroutfov="20" zoomin="0"/>
+    <autorotate useanimation="0" nodedelay="4.00" noderandom="0" speed="0.020" startloaded="0" enabled="1" delay="4.00" returntohorizon="0.000" nodefilter=""/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01"/>
+    <control sensitivity="8" rubberband="0" invertcontrol="1" contextfullscreen="1" lockedwheel="0" speedwheel="1" contextvr="1" lockedkeyboardzoom="0" invertwheel="0" dblclickfullscreen="0" contextprojections="0" simulatemass="1" lockedmouse="0" lockedkeyboard="0" hideabout="1"/>
   </panorama>
   <panorama id="node31" hideabout="1">
-    <input levelingpitch="0" height="3000" levelingroll="0" overlap="1" levelbias="0.400" leveltileurl="tiles/node31/cf_%c/l_%l/c_%x/tile_%y.jpg" leveltilesize="510" width="3000" levelbiashidpi="1.000">
-      <level height="3000" predecode="0" preload="0" width="3000"/>
-      <level height="1500" predecode="0" preload="0" width="1500"/>
-      <level height="750" predecode="0" preload="0" width="750"/>
-      <level height="375" predecode="1" preload="1" width="375"/>
-      <preview strip="1" color="0x808080"/>
+    <input tile1url="images/12-улица-ферма-2-pano_o_1.jpg" prev0url="images/12-улица-ферма-2-pano_o_preview_0.jpg" tile0url="images/12-улица-ферма-2-pano_o_0.jpg" levelingroll="0" prev3url="images/12-улица-ферма-2-pano_o_preview_3.jpg" tilescale="1.033333" tile2url="images/12-улица-ферма-2-pano_o_2.jpg" prev1url="images/12-улица-ферма-2-pano_o_preview_1.jpg" prev4url="images/12-улица-ферма-2-pano_o_preview_4.jpg" prev5url="images/12-улица-ферма-2-pano_o_preview_5.jpg" tile3url="images/12-улица-ферма-2-pano_o_3.jpg" tilesize="300" levelingpitch="0" tile4url="images/12-улица-ферма-2-pano_o_4.jpg" prev2url="images/12-улица-ферма-2-pano_o_preview_2.jpg" tile5url="images/12-улица-ферма-2-pano_o_5.jpg">
+      <preview color="0x808080"/>
     </input>
     <view pannorth="0" fovmode="0">
-      <start projection="4" fov="66.403" pan="-62.5459" tilt="0.775046"/>
-      <flyin projection="9" fov="170" pan="0" tilt="-90"/>
-      <min pan="0" tilt="-90" fovpixel="2"/>
-      <max scaletofit="1" fov="120" fovfisheye="360" pan="360" tilt="90" fovstereographic="270"/>
+      <start fov="66.403" projection="4" tilt="0.775046" pan="-62.5459"/>
+      <flyin fov="170" projection="9" tilt="-90" pan="0"/>
+      <min tilt="-90" pan="0" fovpixel="2"/>
+      <max fovfisheye="360" fov="120" tilt="90" pan="360" scaletofit="1" fovstereographic="270"/>
     </view>
-    <userdata longitude="" customnodeid="" description="АО &quot;Важское&quot;, Архангельская область, село Благовещенское." info="" author="" nodeid="node31" copyright="" source="" tags="====Агрохолдинг Белозорие" heading="0" title="Вид на двор №2" comment="" datetime="10.03.2023 13:17" latitude=""/>
-    <hotspots height="0" wordwrap="1" width="330">
-      <label enabled="1" height="0" bordercolor="0xaaff7f" borderradius="5" backgroundalpha="1" background="1" wordwrap="1" textcolor="0xffffff" border="1" textalpha="1" backgroundcolor="0x005500" width="330" borderalpha="1"/>
-      <polystyle mode="1" bordercolor="0x00aa00" backgroundalpha="0.0862745" handcursor="1" backgroundcolor="0x00aa00" borderalpha="1"/>
-      <hotspot description="" target="95.4/3.7/58.4" url="{node26}" id="Point01" title="Выезд с фермы" pan="-8.84" skinid="2" tilt="2.48"/>
-      <hotspot description="" target="59.7/-7.0/106.3" url="{node25}" id="Point02" title="Отгрузка молока" pan="-83.14" skinid="2" tilt="3.26"/>
-      <hotspot description="" target="175.0/3.8/70.0" url="{node27}" id="Point03" title="Двор №1 " pan="-30.84" skinid="2" tilt="2.32"/>
-      <hotspot description="" target="-82.7/-0.4/76.7" url="{node32}" id="Point04" title="Двор №2" pan="-153.54" skinid="2" tilt="1.54"/>
+    <userdata heading="0" author="" comment="" source="" description="АО &quot;Важское&quot;, Архангельская область, село Благовещенское." datetime="10.03.2023 13:17" tags="====Агрохолдинг Белозорие" latitude="" title="Вид на двор №2" info="" copyright="" nodeid="node31" customnodeid="" longitude=""/>
+    <hotspots wordwrap="1" height="0" width="330">
+      <label bordercolor="0xaaff7f" backgroundcolor="0x005500" borderalpha="1" wordwrap="1" background="1" enabled="1" backgroundalpha="1" height="0" borderradius="5" width="330" textcolor="0xffffff" border="1" textalpha="1"/>
+      <polystyle bordercolor="0x00aa00" backgroundcolor="0x00aa00" borderalpha="1" backgroundalpha="0.0862745" mode="1" handcursor="1"/>
+      <hotspot id="Point01" description="" url="{node26}" tilt="2.48" title="Выезд с фермы" pan="-8.84" skinid="2" target="95.4/3.7/58.4"/>
+      <hotspot id="Point02" description="" url="{node25}" tilt="3.26" title="Отгрузка молока" pan="-83.14" skinid="2" target="59.7/-7.0/106.3"/>
+      <hotspot id="Point03" description="" url="{node27}" tilt="2.32" title="Двор №1 " pan="-30.84" skinid="2" target="175.0/3.8/70.0"/>
+      <hotspot id="Point04" description="" url="{node32}" tilt="1.54" title="Двор №2" pan="-153.54" skinid="2" target="-82.7/-0.4/76.7"/>
     </hotspots>
     <media/>
-    <transition enabled="0" type="crossdissolve" softedge="0" zoomfov="20" zoomoutpause="1" zoomin="0" blendcolor="0x000000" zoomspeed="2" zoomout="0" blendtime="1"/>
-    <autorotate enabled="1" useanimation="0" nodefilter="" nodedelay="0.00" noderandom="1" returntohorizon="0.000" speed="0.020" delay="7.00" startloaded="0"/>
-    <animation syncanimationwithvideo="0" animsequence="Animation01" useinautorotation="0"/>
-    <control invertwheel="0" rubberband="0" lockedkeyboardzoom="0" contextprojections="0" speedwheel="1" invertcontrol="1" sensitivity="8" simulatemass="1" lockedmouse="0" lockedwheel="0" dblclickfullscreen="0" hideabout="1" lockedkeyboard="0" contextfullscreen="1"/>
+    <transition zoomout="0" type="crossdissolve" softedge="0" zoomafterinfov="90" zoomspeed="2" zoomoutpause="1" enabled="0" blendcolor="0x000000" blendtime="1" zoomfov="20" zoomafteroutfov="20" zoomin="0"/>
+    <autorotate useanimation="0" nodedelay="4.00" noderandom="0" speed="0.020" startloaded="0" enabled="1" delay="4.00" returntohorizon="0.000" nodefilter=""/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01"/>
+    <control sensitivity="8" rubberband="0" invertcontrol="1" contextfullscreen="1" lockedwheel="0" speedwheel="1" contextvr="1" lockedkeyboardzoom="0" invertwheel="0" dblclickfullscreen="0" contextprojections="0" simulatemass="1" lockedmouse="0" lockedkeyboard="0" hideabout="1"/>
   </panorama>
   <panorama id="node32" hideabout="1">
-    <input levelingpitch="0" height="3000" levelingroll="0" overlap="1" levelbias="0.400" leveltileurl="tiles/node32/cf_%c/l_%l/c_%x/tile_%y.jpg" leveltilesize="510" width="3000" levelbiashidpi="1.000">
-      <level height="3000" predecode="0" preload="0" width="3000"/>
-      <level height="1500" predecode="0" preload="0" width="1500"/>
-      <level height="750" predecode="0" preload="0" width="750"/>
-      <level height="375" predecode="1" preload="1" width="375"/>
-      <preview strip="1" color="0x808080"/>
+    <input tile1url="images/13-трактор-pano_o_1.jpg" prev0url="images/13-трактор-pano_o_preview_0.jpg" tile0url="images/13-трактор-pano_o_0.jpg" levelingroll="0" prev3url="images/13-трактор-pano_o_preview_3.jpg" tilescale="1.033333" tile2url="images/13-трактор-pano_o_2.jpg" prev1url="images/13-трактор-pano_o_preview_1.jpg" prev4url="images/13-трактор-pano_o_preview_4.jpg" prev5url="images/13-трактор-pano_o_preview_5.jpg" tile3url="images/13-трактор-pano_o_3.jpg" tilesize="300" levelingpitch="0" tile4url="images/13-трактор-pano_o_4.jpg" prev2url="images/13-трактор-pano_o_preview_2.jpg" tile5url="images/13-трактор-pano_o_5.jpg">
+      <preview color="0x808080"/>
     </input>
     <view pannorth="0" fovmode="0">
-      <start projection="4" fov="73.7002" pan="-100.23" tilt="-2.61161"/>
-      <flyin projection="9" fov="170" pan="0" tilt="-90"/>
-      <min pan="0" tilt="-90" fovpixel="2"/>
-      <max scaletofit="1" fov="120" fovfisheye="360" pan="360" tilt="90" fovstereographic="270"/>
+      <start fov="73.7002" projection="4" tilt="-2.61161" pan="-100.23"/>
+      <flyin fov="170" projection="9" tilt="-90" pan="0"/>
+      <min tilt="-90" pan="0" fovpixel="2"/>
+      <max fovfisheye="360" fov="120" tilt="90" pan="360" scaletofit="1" fovstereographic="270"/>
     </view>
-    <userdata longitude="" customnodeid="" description="АО &quot;Важское&quot;, Архангельская область, село Благовещенское." info="" author="" nodeid="node32" copyright="" source="" tags="====Агрохолдинг Белозорие" heading="0" title="Кормление коров" comment="" datetime="" latitude=""/>
-    <hotspots height="0" wordwrap="1" width="330">
-      <label enabled="1" height="0" bordercolor="0xaaff7f" borderradius="5" backgroundalpha="1" background="1" wordwrap="1" textcolor="0xffffff" border="1" textalpha="1" backgroundcolor="0x005500" width="330" borderalpha="1"/>
-      <polystyle mode="1" bordercolor="0x00aa00" backgroundalpha="0.0862745" handcursor="1" backgroundcolor="0x00aa00" borderalpha="1"/>
-      <hotspot description="" target="-153.8/0.2/70.0" url="{node31}" id="Point01" title="Назад, на улицу" pan="-258.41" skinid="2" tilt="5.14"/>
+    <userdata heading="0" author="" comment="" source="" description="АО &quot;Важское&quot;, Архангельская область, село Благовещенское." datetime="" tags="====Агрохолдинг Белозорие" latitude="" title="Кормление коров" info="" copyright="" nodeid="node32" customnodeid="" longitude=""/>
+    <hotspots wordwrap="1" height="0" width="330">
+      <label bordercolor="0xaaff7f" backgroundcolor="0x005500" borderalpha="1" wordwrap="1" background="1" enabled="1" backgroundalpha="1" height="0" borderradius="5" width="330" textcolor="0xffffff" border="1" textalpha="1"/>
+      <polystyle bordercolor="0x00aa00" backgroundcolor="0x00aa00" borderalpha="1" backgroundalpha="0.0862745" mode="1" handcursor="1"/>
+      <hotspot id="Point01" description="" url="{node31}" tilt="5.14" title="Назад, на улицу" pan="-258.41" skinid="2" target="-153.8/0.2/70.0"/>
     </hotspots>
     <media/>
-    <transition enabled="0" type="crossdissolve" softedge="0" zoomfov="20" zoomoutpause="1" zoomin="0" blendcolor="0x000000" zoomspeed="2" zoomout="0" blendtime="1"/>
-    <autorotate enabled="1" useanimation="0" nodefilter="" nodedelay="0.00" noderandom="1" returntohorizon="0.000" speed="0.020" delay="7.00" startloaded="0"/>
-    <animation syncanimationwithvideo="0" animsequence="Animation01" useinautorotation="0"/>
-    <control invertwheel="0" rubberband="0" lockedkeyboardzoom="0" contextprojections="0" speedwheel="1" invertcontrol="1" sensitivity="8" simulatemass="1" lockedmouse="0" lockedwheel="0" dblclickfullscreen="0" hideabout="1" lockedkeyboard="0" contextfullscreen="1"/>
+    <transition zoomout="0" type="crossdissolve" softedge="0" zoomafterinfov="90" zoomspeed="2" zoomoutpause="1" enabled="0" blendcolor="0x000000" blendtime="1" zoomfov="20" zoomafteroutfov="20" zoomin="0"/>
+    <autorotate useanimation="0" nodedelay="4.00" noderandom="0" speed="0.020" startloaded="0" enabled="1" delay="4.00" returntohorizon="0.000" nodefilter=""/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01"/>
+    <control sensitivity="8" rubberband="0" invertcontrol="1" contextfullscreen="1" lockedwheel="0" speedwheel="1" contextvr="1" lockedkeyboardzoom="0" invertwheel="0" dblclickfullscreen="0" contextprojections="0" simulatemass="1" lockedmouse="0" lockedkeyboard="0" hideabout="1"/>
   </panorama>
   <panorama id="node25" hideabout="1">
-    <input levelingpitch="0" height="3000" levelingroll="0" overlap="1" levelbias="0.400" leveltileurl="tiles/node25/cf_%c/l_%l/c_%x/tile_%y.jpg" leveltilesize="510" width="3000" levelbiashidpi="1.000">
-      <level height="3000" predecode="0" preload="0" width="3000"/>
-      <level height="1500" predecode="0" preload="0" width="1500"/>
-      <level height="750" predecode="0" preload="0" width="750"/>
-      <level height="375" predecode="1" preload="1" width="375"/>
-      <preview strip="1" color="0x808080"/>
+    <input tile1url="images/11-ВЫВОЗ-МОЛОКА_o_1.jpg" prev0url="images/11-ВЫВОЗ-МОЛОКА_o_preview_0.jpg" tile0url="images/11-ВЫВОЗ-МОЛОКА_o_0.jpg" levelingroll="0" prev3url="images/11-ВЫВОЗ-МОЛОКА_o_preview_3.jpg" tilescale="1.033333" tile2url="images/11-ВЫВОЗ-МОЛОКА_o_2.jpg" prev1url="images/11-ВЫВОЗ-МОЛОКА_o_preview_1.jpg" prev4url="images/11-ВЫВОЗ-МОЛОКА_o_preview_4.jpg" prev5url="images/11-ВЫВОЗ-МОЛОКА_o_preview_5.jpg" tile3url="images/11-ВЫВОЗ-МОЛОКА_o_3.jpg" tilesize="300" levelingpitch="0" tile4url="images/11-ВЫВОЗ-МОЛОКА_o_4.jpg" prev2url="images/11-ВЫВОЗ-МОЛОКА_o_preview_2.jpg" tile5url="images/11-ВЫВОЗ-МОЛОКА_o_5.jpg">
+      <preview color="0x808080"/>
     </input>
     <view pannorth="0" fovmode="0">
-      <start projection="4" fov="94.0812" pan="55.5012" tilt="-4.6415"/>
-      <flyin projection="9" fov="170" pan="0" tilt="-90"/>
-      <min fov="5" pan="0" tilt="-63.9"/>
-      <max scaletofit="1" fov="120" fovfisheye="360" pan="360" tilt="90" fovstereographic="270"/>
+      <start fov="94.0812" projection="4" tilt="-4.6415" pan="55.5012"/>
+      <flyin fov="170" projection="9" tilt="-90" pan="0"/>
+      <min fov="5" tilt="-63.9" pan="0"/>
+      <max fovfisheye="360" fov="120" tilt="90" pan="360" scaletofit="1" fovstereographic="270"/>
     </view>
-    <userdata longitude="" customnodeid="" description="АО &quot;Важское&quot;, Архангельская область, село Благовещенское." info="" author="" nodeid="node25" copyright="" source="" tags="====Агрохолдинг Белозорие" heading="0" title="Отгрузка молока" comment="" datetime="2023:03:22 23:56:03" latitude=""/>
-    <hotspots height="0" wordwrap="1" width="330">
-      <label enabled="1" height="0" bordercolor="0xaaff7f" borderradius="5" backgroundalpha="1" background="1" wordwrap="1" textcolor="0xffffff" border="1" textalpha="1" backgroundcolor="0x005500" width="330" borderalpha="1"/>
-      <polystyle mode="1" bordercolor="0x00aa00" backgroundalpha="0.0862745" handcursor="1" backgroundcolor="0x00aa00" borderalpha="1"/>
-      <hotspot description="" target="-152.1/3.7/70.0" url="{node31}" id="Point01" title="Вид на &lt;br>двор №2" pan="-27.88" skinid="2" tilt="1.22"/>
-      <hotspot description="" target="-0.8/4.5/70.0" url="{node26}" id="Point02" title="Вид на  &lt;br>двор №1" pan="-59.75" skinid="2" tilt="1.49"/>
+    <userdata heading="0" author="" comment="" source="" description="АО &quot;Важское&quot;, Архангельская область, село Благовещенское." datetime="2023:03:22 23:56:03" tags="====Агрохолдинг Белозорие" latitude="" title="Отгрузка молока" info="" copyright="" nodeid="node25" customnodeid="" longitude=""/>
+    <hotspots wordwrap="1" height="0" width="330">
+      <label bordercolor="0xaaff7f" backgroundcolor="0x005500" borderalpha="1" wordwrap="1" background="1" enabled="1" backgroundalpha="1" height="0" borderradius="5" width="330" textcolor="0xffffff" border="1" textalpha="1"/>
+      <polystyle bordercolor="0x00aa00" backgroundcolor="0x00aa00" borderalpha="1" backgroundalpha="0.0862745" mode="1" handcursor="1"/>
+      <hotspot id="Point01" description="" url="{node31}" tilt="1.22" title="Вид на &lt;br>двор №2" pan="-27.88" skinid="2" target="-152.1/3.7/70.0"/>
+      <hotspot id="Point02" description="" url="{node26}" tilt="1.49" title="Вид на  &lt;br>двор №1" pan="-59.75" skinid="2" target="-0.8/4.5/70.0"/>
     </hotspots>
     <media/>
-    <transition enabled="0" type="crossdissolve" softedge="0" zoomfov="20" zoomoutpause="1" zoomin="0" blendcolor="0x000000" zoomspeed="2" zoomout="0" blendtime="1"/>
-    <autorotate enabled="1" useanimation="0" nodefilter="" nodedelay="0.00" noderandom="1" returntohorizon="0.000" speed="0.020" delay="7.00" startloaded="0"/>
-    <animation syncanimationwithvideo="0" animsequence="Animation01" useinautorotation="0"/>
-    <control invertwheel="0" rubberband="0" lockedkeyboardzoom="0" contextprojections="0" speedwheel="1" invertcontrol="1" sensitivity="8" simulatemass="1" lockedmouse="0" lockedwheel="0" dblclickfullscreen="0" hideabout="1" lockedkeyboard="0" contextfullscreen="1"/>
+    <transition zoomout="0" type="crossdissolve" softedge="0" zoomafterinfov="90" zoomspeed="2" zoomoutpause="1" enabled="0" blendcolor="0x000000" blendtime="1" zoomfov="20" zoomafteroutfov="20" zoomin="0"/>
+    <autorotate useanimation="0" nodedelay="4.00" noderandom="0" speed="0.020" startloaded="0" enabled="1" delay="4.00" returntohorizon="0.000" nodefilter=""/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01"/>
+    <control sensitivity="8" rubberband="0" invertcontrol="1" contextfullscreen="1" lockedwheel="0" speedwheel="1" contextvr="1" lockedkeyboardzoom="0" invertwheel="0" dblclickfullscreen="0" contextprojections="0" simulatemass="1" lockedmouse="0" lockedkeyboard="0" hideabout="1"/>
   </panorama>
   <panorama id="node46" hideabout="1">
-    <input levelingpitch="0" height="5000" levelingroll="0" overlap="1" levelbias="0.400" leveltileurl="tiles/node46/cf_%c/l_%l/c_%x/tile_%y.jpg" leveltilesize="510" width="5000" levelbiashidpi="1.000">
-      <level height="5000" predecode="0" preload="0" width="5000"/>
-      <level height="2500" predecode="0" preload="0" width="2500"/>
-      <level height="1250" predecode="0" preload="0" width="1250"/>
-      <level height="625" predecode="0" preload="0" width="625"/>
-      <level height="312" predecode="1" preload="1" width="312"/>
-      <preview strip="1" color="0x808080"/>
+    <input tile1url="images/sRGB-2023-14-magazin-pano-20000-10000_o_1.jpg" prev0url="images/sRGB-2023-14-magazin-pano-20000-10000_o_preview_0.jpg" tile0url="images/sRGB-2023-14-magazin-pano-20000-10000_o_0.jpg" levelingroll="0" prev3url="images/sRGB-2023-14-magazin-pano-20000-10000_o_preview_3.jpg" tilescale="1.033333" tile2url="images/sRGB-2023-14-magazin-pano-20000-10000_o_2.jpg" prev1url="images/sRGB-2023-14-magazin-pano-20000-10000_o_preview_1.jpg" prev4url="images/sRGB-2023-14-magazin-pano-20000-10000_o_preview_4.jpg" prev5url="images/sRGB-2023-14-magazin-pano-20000-10000_o_preview_5.jpg" tile3url="images/sRGB-2023-14-magazin-pano-20000-10000_o_3.jpg" tilesize="300" levelingpitch="0" tile4url="images/sRGB-2023-14-magazin-pano-20000-10000_o_4.jpg" prev2url="images/sRGB-2023-14-magazin-pano-20000-10000_o_preview_2.jpg" tile5url="images/sRGB-2023-14-magazin-pano-20000-10000_o_5.jpg">
+      <preview color="0x808080"/>
     </input>
     <view pannorth="0" fovmode="0">
-      <start projection="4" fov="70" pan="0" tilt="0"/>
-      <flyin projection="9" fov="170" pan="0" tilt="-90"/>
-      <min pan="0" tilt="-90" fovpixel="2"/>
-      <max scaletofit="1" fov="120" fovfisheye="360" pan="360" tilt="90" fovstereographic="270"/>
+      <start fov="70" projection="4" tilt="0" pan="0"/>
+      <flyin fov="170" projection="9" tilt="-90" pan="0"/>
+      <min tilt="-90" pan="0" fovpixel="2"/>
+      <max fovfisheye="360" fov="120" tilt="90" pan="360" scaletofit="1" fovstereographic="270"/>
     </view>
-    <userdata longitude="" customnodeid="" description="Агрохолдинг Белозорие – первый агрохолдинг Архангельской области. Фирменный магазин . Архангельск, улица Выучейского, 18с1" info="" author="" nodeid="node46" copyright="" source="" tags="====Агрохолдинг Белозорие-2" heading="0" title="Фирменный магазин" comment="" datetime="30.12.2022 11:04" latitude=""/>
-    <hotspots height="0" wordwrap="1" width="330">
-      <label enabled="1" height="0" bordercolor="0xaaff7f" borderradius="5" backgroundalpha="1" background="1" wordwrap="1" textcolor="0xffffff" border="1" textalpha="1" backgroundcolor="0x005500" width="330" borderalpha="1"/>
-      <polystyle mode="1" bordercolor="0x00aa00" backgroundalpha="0.0862745" handcursor="1" backgroundcolor="0x00aa00" borderalpha="1"/>
-      <hotspot description="" target="163.3/5.7/67.8" url="{node48}" id="Point01" title="Назад, на  производство" pan="-209.78" skinid="2" tilt="-0.98"/>
+    <userdata heading="0" author="" comment="" source="" description="Агрохолдинг Белозорие – первый агрохолдинг Архангельской области. Фирменный магазин . Архангельск, улица Выучейского, 18с1" datetime="30.12.2022 11:04" tags="====Агрохолдинг Белозорие-2" latitude="" title="Фирменный магазин" info="" copyright="" nodeid="node46" customnodeid="" longitude=""/>
+    <hotspots wordwrap="1" height="0" width="330">
+      <label bordercolor="0xaaff7f" backgroundcolor="0x005500" borderalpha="1" wordwrap="1" background="1" enabled="1" backgroundalpha="1" height="0" borderradius="5" width="330" textcolor="0xffffff" border="1" textalpha="1"/>
+      <polystyle bordercolor="0x00aa00" backgroundcolor="0x00aa00" borderalpha="1" backgroundalpha="0.0862745" mode="1" handcursor="1"/>
     </hotspots>
     <media/>
-    <transition enabled="0" type="crossdissolve" softedge="0" zoomfov="20" zoomoutpause="1" zoomin="0" blendcolor="0x000000" zoomspeed="2" zoomout="0" blendtime="1"/>
-    <autorotate enabled="1" useanimation="0" nodefilter="" nodedelay="0.00" noderandom="1" returntohorizon="0.000" speed="0.020" delay="7.00" startloaded="0"/>
-    <animation syncanimationwithvideo="0" animsequence="Animation01" useinautorotation="0"/>
-    <control invertwheel="0" rubberband="0" lockedkeyboardzoom="0" contextprojections="0" speedwheel="1" invertcontrol="1" sensitivity="8" simulatemass="1" lockedmouse="0" lockedwheel="0" dblclickfullscreen="0" hideabout="1" lockedkeyboard="0" contextfullscreen="1"/>
-  </panorama>
-  <panorama id="node47" hideabout="1">
-    <input levelingpitch="0" height="3750" levelingroll="0" overlap="1" levelbias="0.400" leveltileurl="tiles/node47/cf_%c/l_%l/c_%x/tile_%y.jpg" leveltilesize="510" width="3750" levelbiashidpi="1.000">
-      <level height="3750" predecode="0" preload="0" width="3750"/>
-      <level height="1875" predecode="0" preload="0" width="1875"/>
-      <level height="937" predecode="0" preload="0" width="937"/>
-      <level height="468" predecode="1" preload="1" width="468"/>
-      <preview strip="1" color="0x808080"/>
-    </input>
-    <view pannorth="0" fovmode="0">
-      <start projection="4" fov="70" pan="0" tilt="0"/>
-      <flyin projection="9" fov="170" pan="0" tilt="-90"/>
-      <min fov="2" pan="-23.76" tilt="-67.72"/>
-      <max scaletofit="1" fov="60" fovfisheye="360" pan="77.59" tilt="27.59" fovstereographic="270"/>
-    </view>
-    <userdata longitude="" customnodeid="" description="Склад готовой продукции" info="" author="" nodeid="node47" copyright="" source="" tags="====Агрохолдинг Белозорие-2" heading="0" title="Склад готовой продукции" comment="" datetime="17.04.2023 19:57" latitude=""/>
-    <hotspots height="0" wordwrap="1" width="330">
-      <label enabled="1" height="0" bordercolor="0xaaff7f" borderradius="5" backgroundalpha="1" background="1" wordwrap="1" textcolor="0xffffff" border="1" textalpha="1" backgroundcolor="0x005500" width="330" borderalpha="1"/>
-      <polystyle mode="1" bordercolor="0x00aa00" backgroundalpha="0.0862745" handcursor="1" backgroundcolor="0x00aa00" borderalpha="1"/>
-      <hotspot description="" target="135.1/-4.5/70.0" url="{node48}" id="Point01" title="Склад готовой продукции, вечер" pan="-268.05" skinid="2" tilt="-1.74"/>
-      <hotspot description="Далее по складу" target="-177.3/-3.0/67.8" url="{node48}" id="Point02" title="Далее по складу" pan="-292.16" skinid="2-l" tilt="-5.39"/>
-    </hotspots>
-    <media/>
-    <transition enabled="0" type="crossdissolve" softedge="0" zoomfov="20" zoomoutpause="1" zoomin="0" blendcolor="0x000000" zoomspeed="2" zoomout="0" blendtime="1"/>
-    <autorotate enabled="1" useanimation="0" nodefilter="" nodedelay="0.00" noderandom="1" returntohorizon="0.000" speed="0.020" delay="7.00" startloaded="0"/>
-    <animation syncanimationwithvideo="0" animsequence="Animation01" useinautorotation="0"/>
-    <control invertwheel="0" rubberband="0" lockedkeyboardzoom="0" contextprojections="0" speedwheel="1" invertcontrol="1" sensitivity="8" simulatemass="1" lockedmouse="0" lockedwheel="0" dblclickfullscreen="0" hideabout="1" lockedkeyboard="0" contextfullscreen="1"/>
-  </panorama>
-  <panorama id="node48" hideabout="1">
-    <input levelingpitch="0" height="3750" levelingroll="0" overlap="1" levelbias="0.400" leveltileurl="tiles/node48/cf_%c/l_%l/c_%x/tile_%y.jpg" leveltilesize="510" width="3750" levelbiashidpi="1.000">
-      <level height="3750" predecode="0" preload="0" width="3750"/>
-      <level height="1875" predecode="0" preload="0" width="1875"/>
-      <level height="937" predecode="0" preload="0" width="937"/>
-      <level height="468" predecode="1" preload="1" width="468"/>
-      <preview strip="1" color="0x808080"/>
-    </input>
-    <view pannorth="0" fovmode="0">
-      <start projection="4" fov="67.75" pan="-23.79" tilt="-5.57"/>
-      <flyin projection="9" fov="170" pan="0" tilt="-90"/>
-      <min pan="98.02" tilt="-71" fovpixel="2"/>
-      <max scaletofit="1" fov="120" fovfisheye="360" pan="266.05" tilt="90" fovstereographic="270"/>
-    </view>
-    <userdata longitude="" customnodeid="" description="Склад готовой продукции" info="" author="" nodeid="node48" copyright="" source="" tags="====Агрохолдинг Белозорие-2" heading="0" title="Склад готовой продукции" comment="" datetime="17.04.2023 20:06" latitude=""/>
-    <hotspots height="0" wordwrap="1" width="330">
-      <label enabled="1" height="0" bordercolor="0xaaff7f" borderradius="5" backgroundalpha="1" background="1" wordwrap="1" textcolor="0xffffff" border="1" textalpha="1" backgroundcolor="0x005500" width="330" borderalpha="1"/>
-      <polystyle mode="1" bordercolor="0x00aa00" backgroundalpha="0.0862745" handcursor="1" backgroundcolor="0x00aa00" borderalpha="1"/>
-      <hotspot description="" target="-72.9/2.3/70.0" url="{node47}" id="Point01" title="Склад готовой продукции, вечер" pan="-46.04" skinid="2" tilt="-4.83"/>
-      <hotspot description="" target="-18.6/0.0/70.0" url="{node46}" id="Point03" title="В фирменный  магазин" pan="-250.73" skinid="2-r" tilt="-1.36"/>
-      <hotspot description="" target="151.6/-1.2/70.0" url="{node34}" id="Point04" title="В цех розлива воды" pan="-187.36" skinid="2" tilt="-4"/>
-      <hotspot description="" target="-101.9/-1.6/70.0" url="{node40}" id="Point05" title="Назад в цех фасовки цельномолочной и кисломолочной продукции" pan="-117.57" skinid="2" tilt="-5.8"/>
-      <hotspot description="Далее по складу" target="8.1/-0.1/70.0" url="{node47}" id="Point02" title="Далее по складу" pan="-104.01" skinid="2-l" tilt="0.35"/>
-    </hotspots>
-    <media/>
-    <transition enabled="0" type="crossdissolve" softedge="0" zoomfov="20" zoomoutpause="1" zoomin="0" blendcolor="0x000000" zoomspeed="2" zoomout="0" blendtime="1"/>
-    <autorotate enabled="1" useanimation="0" nodefilter="" nodedelay="0.00" noderandom="1" returntohorizon="0.000" speed="0.020" delay="7.00" startloaded="0"/>
-    <animation syncanimationwithvideo="0" animsequence="Animation01" useinautorotation="0"/>
-    <control invertwheel="0" rubberband="0" lockedkeyboardzoom="0" contextprojections="0" speedwheel="1" invertcontrol="1" sensitivity="8" simulatemass="1" lockedmouse="0" lockedwheel="0" dblclickfullscreen="0" hideabout="1" lockedkeyboard="0" contextfullscreen="1"/>
-  </panorama>
-  <panorama id="node44" hideabout="1">
-    <input levelingpitch="0" height="3000" levelingroll="0" overlap="1" levelbias="0.400" leveltileurl="tiles/node44/cf_%c/l_%l/c_%x/tile_%y.jpg" leveltilesize="510" width="3000" levelbiashidpi="1.000">
-      <level height="3000" predecode="0" preload="0" width="3000"/>
-      <level height="1500" predecode="0" preload="0" width="1500"/>
-      <level height="750" predecode="0" preload="0" width="750"/>
-      <level height="375" predecode="1" preload="1" width="375"/>
-      <preview strip="1" color="0x808080"/>
-    </input>
-    <view pannorth="0" fovmode="0">
-      <start projection="4" fov="77.68" pan="-91.32" tilt="6.28"/>
-      <flyin projection="9" fov="170" pan="0" tilt="-90"/>
-      <min pan="0" tilt="-66.28" fovpixel="2"/>
-      <max scaletofit="1" fov="120" fovfisheye="360" pan="360" tilt="90" fovstereographic="270"/>
-    </view>
-    <userdata longitude="" customnodeid="" description="Котельная" info="" author="" nodeid="node44" copyright="" source="" tags="====Агрохолдинг Белозорие-2" heading="0" title="Котельная" comment="" datetime="04.04.2023 15:15" latitude=""/>
-    <hotspots height="0" wordwrap="1" width="330">
-      <label enabled="1" height="0" bordercolor="0xaaff7f" borderradius="5" backgroundalpha="1" background="1" wordwrap="1" textcolor="0xffffff" border="1" textalpha="1" backgroundcolor="0x005500" width="330" borderalpha="1"/>
-      <polystyle mode="1" bordercolor="0x00aa00" backgroundalpha="0.0862745" handcursor="1" backgroundcolor="0x00aa00" borderalpha="1"/>
-      <hotspot description="" target="61.8/-0.6/70.0" url="{node18}" id="Point01" title="Назад, к молокоприемному&lt;br> отделению" pan="-287.94" skinid="2" tilt="-5.61"/>
-      <hotspot description="Дальше" target="60.1/1.0/76.7" url="{node45}" id="Point02" title="Дальше" pan="-102.05" skinid="2" tilt="1.29"/>
-    </hotspots>
-    <media/>
-    <transition enabled="0" type="crossdissolve" softedge="0" zoomfov="20" zoomoutpause="1" zoomin="0" blendcolor="0x000000" zoomspeed="2" zoomout="0" blendtime="1"/>
-    <autorotate enabled="1" useanimation="0" nodefilter="" nodedelay="0.00" noderandom="1" returntohorizon="0.000" speed="0.020" delay="7.00" startloaded="0"/>
-    <animation syncanimationwithvideo="0" animsequence="Animation01" useinautorotation="0"/>
-    <control invertwheel="0" rubberband="0" lockedkeyboardzoom="0" contextprojections="0" speedwheel="1" invertcontrol="1" sensitivity="8" simulatemass="1" lockedmouse="0" lockedwheel="0" dblclickfullscreen="0" hideabout="1" lockedkeyboard="0" contextfullscreen="1"/>
-  </panorama>
-  <panorama id="node45" hideabout="1">
-    <input levelingpitch="0" height="3000" levelingroll="0" overlap="1" levelbias="0.400" leveltileurl="tiles/node45/cf_%c/l_%l/c_%x/tile_%y.jpg" leveltilesize="510" width="3000" levelbiashidpi="1.000">
-      <level height="3000" predecode="0" preload="0" width="3000"/>
-      <level height="1500" predecode="0" preload="0" width="1500"/>
-      <level height="750" predecode="0" preload="0" width="750"/>
-      <level height="375" predecode="1" preload="1" width="375"/>
-      <preview strip="1" color="0x808080"/>
-    </input>
-    <view pannorth="0" fovmode="0">
-      <start projection="4" fov="70" pan="0" tilt="0"/>
-      <flyin projection="9" fov="170" pan="0" tilt="-90"/>
-      <min pan="0" tilt="-66.6" fovpixel="2"/>
-      <max scaletofit="1" fov="120" fovfisheye="360" pan="360" tilt="90" fovstereographic="270"/>
-    </view>
-    <userdata longitude="" customnodeid="" description="Котельная" info="" author="" nodeid="node45" copyright="" source="" tags="====Агрохолдинг Белозорие-2" heading="0" title="Котельная" comment="" datetime="04.04.2023 15:09" latitude=""/>
-    <hotspots height="0" wordwrap="1" width="330">
-      <label enabled="1" height="0" bordercolor="0xaaff7f" borderradius="5" backgroundalpha="1" background="1" wordwrap="1" textcolor="0xffffff" border="1" textalpha="1" backgroundcolor="0x005500" width="330" borderalpha="1"/>
-      <polystyle mode="1" bordercolor="0x00aa00" backgroundalpha="0.0862745" handcursor="1" backgroundcolor="0x00aa00" borderalpha="1"/>
-      <hotspot description="Назад" target="86.6/-0.1/85.0" url="{node44}" id="Point01" title="Назад" pan="-243.92" skinid="2" tilt="0.44"/>
-    </hotspots>
-    <media/>
-    <transition enabled="0" type="crossdissolve" softedge="0" zoomfov="20" zoomoutpause="1" zoomin="0" blendcolor="0x000000" zoomspeed="2" zoomout="0" blendtime="1"/>
-    <autorotate enabled="1" useanimation="0" nodefilter="" nodedelay="0.00" noderandom="1" returntohorizon="0.000" speed="0.020" delay="7.00" startloaded="0"/>
-    <animation syncanimationwithvideo="0" animsequence="Animation01" useinautorotation="0"/>
-    <control invertwheel="0" rubberband="0" lockedkeyboardzoom="0" contextprojections="0" speedwheel="1" invertcontrol="1" sensitivity="8" simulatemass="1" lockedmouse="0" lockedwheel="0" dblclickfullscreen="0" hideabout="1" lockedkeyboard="0" contextfullscreen="1"/>
+    <transition zoomout="0" type="crossdissolve" softedge="0" zoomafterinfov="90" zoomspeed="2" zoomoutpause="1" enabled="0" blendcolor="0x000000" blendtime="1" zoomfov="20" zoomafteroutfov="20" zoomin="0"/>
+    <autorotate useanimation="0" nodedelay="4.00" noderandom="0" speed="0.020" startloaded="0" enabled="1" delay="4.00" returntohorizon="0.000" nodefilter=""/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01"/>
+    <control sensitivity="8" rubberband="0" invertcontrol="1" contextfullscreen="1" lockedwheel="0" speedwheel="1" contextvr="1" lockedkeyboardzoom="0" invertwheel="0" dblclickfullscreen="0" contextprojections="0" simulatemass="1" lockedmouse="0" lockedkeyboard="0" hideabout="1"/>
   </panorama>
   <masternode>
-    <userdata longitude="" customnodeid="" description="" info="" author="" nodeid="master" copyright="" source="" tags="" heading="0" title="" comment="" datetime="" latitude=""/>
+    <userdata heading="0" author="" comment="" source="" description="" datetime="" tags="" latitude="" title="" info="" copyright="" nodeid="master" customnodeid="" longitude=""/>
   </masternode>
 </tour>
