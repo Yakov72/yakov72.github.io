@@ -19,7 +19,7 @@
     </hotspots>
     <media/>
     <transition zoomout="0" type="crossdissolve" softedge="0" zoomafterinfov="90" zoomspeed="2" zoomoutpause="1" enabled="0" blendcolor="0x000000" blendtime="1" zoomfov="20" zoomafteroutfov="20" zoomin="0"/>
-    <autorotate useanimation="0" nodedelay="4.00" noderandom="0" speed="0.020" startloaded="0" enabled="1" delay="4.00" returntohorizon="0.000" nodefilter=""/>
+    <autorotate useanimation="0" nodedelay="4.00" noderandom="0" speed="0.070" startloaded="0" enabled="1" delay="2.00" returntohorizon="0.000" nodefilter=""/>
     <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01"/>
     <control sensitivity="8" rubberband="0" invertcontrol="1" contextfullscreen="1" lockedwheel="0" speedwheel="1" contextvr="1" lockedkeyboardzoom="0" invertwheel="0" dblclickfullscreen="0" contextprojections="0" simulatemass="1" lockedmouse="0" lockedkeyboard="0" hideabout="1"/>
   </panorama>
@@ -48,7 +48,7 @@
     </hotspots>
     <media/>
     <transition zoomout="0" type="crossdissolve" softedge="0" zoomafterinfov="90" zoomspeed="2" zoomoutpause="1" enabled="0" blendcolor="0x000000" blendtime="1" zoomfov="20" zoomafteroutfov="20" zoomin="0"/>
-    <autorotate useanimation="0" nodedelay="4.00" noderandom="0" speed="0.020" startloaded="0" enabled="1" delay="4.00" returntohorizon="0.000" nodefilter=""/>
+    <autorotate useanimation="0" nodedelay="4.00" noderandom="0" speed="0.070" startloaded="0" enabled="1" delay="2.00" returntohorizon="0.000" nodefilter=""/>
     <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01"/>
     <control sensitivity="8" rubberband="0" invertcontrol="1" contextfullscreen="1" lockedwheel="0" speedwheel="1" contextvr="1" lockedkeyboardzoom="0" invertwheel="0" dblclickfullscreen="0" contextprojections="0" simulatemass="1" lockedmouse="0" lockedkeyboard="0" hideabout="1"/>
   </panorama>
@@ -76,7 +76,7 @@
     </hotspots>
     <media/>
     <transition zoomout="0" type="crossdissolve" softedge="0" zoomafterinfov="90" zoomspeed="2" zoomoutpause="1" enabled="0" blendcolor="0x000000" blendtime="1" zoomfov="20" zoomafteroutfov="20" zoomin="0"/>
-    <autorotate useanimation="0" nodedelay="4.00" noderandom="0" speed="0.020" startloaded="0" enabled="1" delay="4.00" returntohorizon="0.000" nodefilter=""/>
+    <autorotate useanimation="0" nodedelay="4.00" noderandom="0" speed="0.070" startloaded="0" enabled="1" delay="2.00" returntohorizon="0.000" nodefilter=""/>
     <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01"/>
     <control sensitivity="8" rubberband="0" invertcontrol="1" contextfullscreen="1" lockedwheel="0" speedwheel="1" contextvr="1" lockedkeyboardzoom="0" invertwheel="0" dblclickfullscreen="0" contextprojections="0" simulatemass="1" lockedmouse="0" lockedkeyboard="0" hideabout="1"/>
   </panorama>
@@ -97,7 +97,7 @@
     </hotspots>
     <media/>
     <transition zoomout="0" type="crossdissolve" softedge="0" zoomafterinfov="90" zoomspeed="2" zoomoutpause="1" enabled="0" blendcolor="0x000000" blendtime="1" zoomfov="20" zoomafteroutfov="20" zoomin="0"/>
-    <autorotate useanimation="0" nodedelay="4.00" noderandom="0" speed="0.020" startloaded="0" enabled="1" delay="4.00" returntohorizon="0.000" nodefilter=""/>
+    <autorotate useanimation="0" nodedelay="4.00" noderandom="0" speed="0.070" startloaded="0" enabled="1" delay="2.00" returntohorizon="0.000" nodefilter=""/>
     <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01"/>
     <control sensitivity="8" rubberband="0" invertcontrol="1" contextfullscreen="1" lockedwheel="0" speedwheel="1" contextvr="1" lockedkeyboardzoom="0" invertwheel="0" dblclickfullscreen="0" contextprojections="0" simulatemass="1" lockedmouse="0" lockedkeyboard="0" hideabout="1"/>
   </panorama>
@@ -118,7 +118,7 @@
     </hotspots>
     <media/>
     <transition zoomout="0" type="crossdissolve" softedge="0" zoomafterinfov="90" zoomspeed="2" zoomoutpause="1" enabled="0" blendcolor="0x000000" blendtime="1" zoomfov="20" zoomafteroutfov="20" zoomin="0"/>
-    <autorotate useanimation="0" nodedelay="4.00" noderandom="0" speed="0.020" startloaded="0" enabled="1" delay="4.00" returntohorizon="0.000" nodefilter=""/>
+    <autorotate useanimation="0" nodedelay="4.00" noderandom="0" speed="0.070" startloaded="0" enabled="1" delay="2.00" returntohorizon="0.000" nodefilter=""/>
     <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01"/>
     <control sensitivity="8" rubberband="0" invertcontrol="1" contextfullscreen="1" lockedwheel="0" speedwheel="1" contextvr="1" lockedkeyboardzoom="0" invertwheel="0" dblclickfullscreen="0" contextprojections="0" simulatemass="1" lockedmouse="0" lockedkeyboard="0" hideabout="1"/>
   </panorama>
@@ -140,7 +140,7 @@
     </hotspots>
     <media/>
     <transition zoomout="0" type="crossdissolve" softedge="0" zoomafterinfov="90" zoomspeed="2" zoomoutpause="1" enabled="0" blendcolor="0x000000" blendtime="1" zoomfov="20" zoomafteroutfov="20" zoomin="0"/>
-    <autorotate useanimation="0" nodedelay="4.00" noderandom="0" speed="0.020" startloaded="0" enabled="1" delay="4.00" returntohorizon="0.000" nodefilter=""/>
+    <autorotate useanimation="0" nodedelay="4.00" noderandom="0" speed="0.070" startloaded="0" enabled="1" delay="2.00" returntohorizon="0.000" nodefilter=""/>
     <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01"/>
     <control sensitivity="8" rubberband="0" invertcontrol="1" contextfullscreen="1" lockedwheel="0" speedwheel="1" contextvr="1" lockedkeyboardzoom="0" invertwheel="0" dblclickfullscreen="0" contextprojections="0" simulatemass="1" lockedmouse="0" lockedkeyboard="0" hideabout="1"/>
   </panorama>
@@ -166,7 +166,7 @@
     </hotspots>
     <media/>
     <transition zoomout="0" type="crossdissolve" softedge="0" zoomafterinfov="90" zoomspeed="2" zoomoutpause="1" enabled="0" blendcolor="0x000000" blendtime="1" zoomfov="20" zoomafteroutfov="20" zoomin="0"/>
-    <autorotate useanimation="0" nodedelay="4.00" noderandom="0" speed="0.020" startloaded="0" enabled="1" delay="4.00" returntohorizon="0.000" nodefilter=""/>
+    <autorotate useanimation="0" nodedelay="4.00" noderandom="0" speed="0.070" startloaded="0" enabled="1" delay="2.00" returntohorizon="0.000" nodefilter=""/>
     <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01"/>
     <control sensitivity="8" rubberband="0" invertcontrol="1" contextfullscreen="1" lockedwheel="0" speedwheel="1" contextvr="1" lockedkeyboardzoom="0" invertwheel="0" dblclickfullscreen="0" contextprojections="0" simulatemass="1" lockedmouse="0" lockedkeyboard="0" hideabout="1"/>
   </panorama>
@@ -189,7 +189,7 @@
     </hotspots>
     <media/>
     <transition zoomout="0" type="crossdissolve" softedge="0" zoomafterinfov="90" zoomspeed="2" zoomoutpause="1" enabled="0" blendcolor="0x000000" blendtime="1" zoomfov="20" zoomafteroutfov="20" zoomin="0"/>
-    <autorotate useanimation="0" nodedelay="4.00" noderandom="0" speed="0.020" startloaded="0" enabled="1" delay="4.00" returntohorizon="0.000" nodefilter=""/>
+    <autorotate useanimation="0" nodedelay="4.00" noderandom="0" speed="0.070" startloaded="0" enabled="1" delay="2.00" returntohorizon="0.000" nodefilter=""/>
     <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01"/>
     <control sensitivity="8" rubberband="0" invertcontrol="1" contextfullscreen="1" lockedwheel="0" speedwheel="1" contextvr="1" lockedkeyboardzoom="0" invertwheel="0" dblclickfullscreen="0" contextprojections="0" simulatemass="1" lockedmouse="0" lockedkeyboard="0" hideabout="1"/>
   </panorama>
@@ -211,7 +211,7 @@
     </hotspots>
     <media/>
     <transition zoomout="0" type="crossdissolve" softedge="0" zoomafterinfov="90" zoomspeed="2" zoomoutpause="1" enabled="0" blendcolor="0x000000" blendtime="1" zoomfov="20" zoomafteroutfov="20" zoomin="0"/>
-    <autorotate useanimation="0" nodedelay="4.00" noderandom="0" speed="0.020" startloaded="0" enabled="1" delay="4.00" returntohorizon="0.000" nodefilter=""/>
+    <autorotate useanimation="0" nodedelay="4.00" noderandom="0" speed="0.070" startloaded="0" enabled="1" delay="2.00" returntohorizon="0.000" nodefilter=""/>
     <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01"/>
     <control sensitivity="8" rubberband="0" invertcontrol="1" contextfullscreen="1" lockedwheel="0" speedwheel="1" contextvr="1" lockedkeyboardzoom="0" invertwheel="0" dblclickfullscreen="0" contextprojections="0" simulatemass="1" lockedmouse="0" lockedkeyboard="0" hideabout="1"/>
   </panorama>
@@ -234,7 +234,7 @@
     </hotspots>
     <media/>
     <transition zoomout="0" type="crossdissolve" softedge="0" zoomafterinfov="90" zoomspeed="2" zoomoutpause="1" enabled="0" blendcolor="0x000000" blendtime="1" zoomfov="20" zoomafteroutfov="20" zoomin="0"/>
-    <autorotate useanimation="0" nodedelay="4.00" noderandom="0" speed="0.020" startloaded="0" enabled="1" delay="4.00" returntohorizon="0.000" nodefilter=""/>
+    <autorotate useanimation="0" nodedelay="4.00" noderandom="0" speed="0.070" startloaded="0" enabled="1" delay="2.00" returntohorizon="0.000" nodefilter=""/>
     <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01"/>
     <control sensitivity="8" rubberband="0" invertcontrol="1" contextfullscreen="1" lockedwheel="0" speedwheel="1" contextvr="1" lockedkeyboardzoom="0" invertwheel="0" dblclickfullscreen="0" contextprojections="0" simulatemass="1" lockedmouse="0" lockedkeyboard="0" hideabout="1"/>
   </panorama>
@@ -258,7 +258,7 @@
     </hotspots>
     <media/>
     <transition zoomout="0" type="crossdissolve" softedge="0" zoomafterinfov="90" zoomspeed="2" zoomoutpause="1" enabled="0" blendcolor="0x000000" blendtime="1" zoomfov="20" zoomafteroutfov="20" zoomin="0"/>
-    <autorotate useanimation="0" nodedelay="4.00" noderandom="0" speed="0.020" startloaded="0" enabled="1" delay="4.00" returntohorizon="0.000" nodefilter=""/>
+    <autorotate useanimation="0" nodedelay="4.00" noderandom="0" speed="0.070" startloaded="0" enabled="1" delay="2.00" returntohorizon="0.000" nodefilter=""/>
     <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01"/>
     <control sensitivity="8" rubberband="0" invertcontrol="1" contextfullscreen="1" lockedwheel="0" speedwheel="1" contextvr="1" lockedkeyboardzoom="0" invertwheel="0" dblclickfullscreen="0" contextprojections="0" simulatemass="1" lockedmouse="0" lockedkeyboard="0" hideabout="1"/>
   </panorama>
@@ -280,7 +280,7 @@
     </hotspots>
     <media/>
     <transition zoomout="0" type="crossdissolve" softedge="0" zoomafterinfov="90" zoomspeed="2" zoomoutpause="1" enabled="0" blendcolor="0x000000" blendtime="1" zoomfov="20" zoomafteroutfov="20" zoomin="0"/>
-    <autorotate useanimation="0" nodedelay="4.00" noderandom="0" speed="0.020" startloaded="0" enabled="1" delay="4.00" returntohorizon="0.000" nodefilter=""/>
+    <autorotate useanimation="0" nodedelay="4.00" noderandom="0" speed="0.070" startloaded="0" enabled="1" delay="2.00" returntohorizon="0.000" nodefilter=""/>
     <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01"/>
     <control sensitivity="8" rubberband="0" invertcontrol="1" contextfullscreen="1" lockedwheel="0" speedwheel="1" contextvr="1" lockedkeyboardzoom="0" invertwheel="0" dblclickfullscreen="0" contextprojections="0" simulatemass="1" lockedmouse="0" lockedkeyboard="0" hideabout="1"/>
   </panorama>
@@ -305,7 +305,7 @@
     </hotspots>
     <media/>
     <transition zoomout="0" type="crossdissolve" softedge="0" zoomafterinfov="90" zoomspeed="2" zoomoutpause="1" enabled="0" blendcolor="0x000000" blendtime="1" zoomfov="20" zoomafteroutfov="20" zoomin="0"/>
-    <autorotate useanimation="0" nodedelay="4.00" noderandom="0" speed="0.020" startloaded="0" enabled="1" delay="4.00" returntohorizon="0.000" nodefilter=""/>
+    <autorotate useanimation="0" nodedelay="4.00" noderandom="0" speed="0.070" startloaded="0" enabled="1" delay="2.00" returntohorizon="0.000" nodefilter=""/>
     <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01"/>
     <control sensitivity="8" rubberband="0" invertcontrol="1" contextfullscreen="1" lockedwheel="0" speedwheel="1" contextvr="1" lockedkeyboardzoom="0" invertwheel="0" dblclickfullscreen="0" contextprojections="0" simulatemass="1" lockedmouse="0" lockedkeyboard="0" hideabout="1"/>
   </panorama>
@@ -332,7 +332,7 @@
     </hotspots>
     <media/>
     <transition zoomout="0" type="crossdissolve" softedge="0" zoomafterinfov="90" zoomspeed="2" zoomoutpause="1" enabled="0" blendcolor="0x000000" blendtime="1" zoomfov="20" zoomafteroutfov="20" zoomin="0"/>
-    <autorotate useanimation="0" nodedelay="4.00" noderandom="0" speed="0.020" startloaded="0" enabled="1" delay="4.00" returntohorizon="0.000" nodefilter=""/>
+    <autorotate useanimation="0" nodedelay="4.00" noderandom="0" speed="0.070" startloaded="0" enabled="1" delay="2.00" returntohorizon="0.000" nodefilter=""/>
     <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01"/>
     <control sensitivity="8" rubberband="0" invertcontrol="1" contextfullscreen="1" lockedwheel="0" speedwheel="1" contextvr="1" lockedkeyboardzoom="0" invertwheel="0" dblclickfullscreen="0" contextprojections="0" simulatemass="1" lockedmouse="0" lockedkeyboard="0" hideabout="1"/>
   </panorama>
@@ -354,7 +354,7 @@
     </hotspots>
     <media/>
     <transition zoomout="0" type="crossdissolve" softedge="0" zoomafterinfov="90" zoomspeed="2" zoomoutpause="1" enabled="0" blendcolor="0x000000" blendtime="1" zoomfov="20" zoomafteroutfov="20" zoomin="0"/>
-    <autorotate useanimation="0" nodedelay="4.00" noderandom="0" speed="0.020" startloaded="0" enabled="1" delay="4.00" returntohorizon="0.000" nodefilter=""/>
+    <autorotate useanimation="0" nodedelay="4.00" noderandom="0" speed="0.070" startloaded="0" enabled="1" delay="2.00" returntohorizon="0.000" nodefilter=""/>
     <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01"/>
     <control sensitivity="8" rubberband="0" invertcontrol="1" contextfullscreen="1" lockedwheel="0" speedwheel="1" contextvr="1" lockedkeyboardzoom="0" invertwheel="0" dblclickfullscreen="0" contextprojections="0" simulatemass="1" lockedmouse="0" lockedkeyboard="0" hideabout="1"/>
   </panorama>
@@ -379,7 +379,7 @@
     </hotspots>
     <media/>
     <transition zoomout="0" type="crossdissolve" softedge="0" zoomafterinfov="90" zoomspeed="2" zoomoutpause="1" enabled="0" blendcolor="0x000000" blendtime="1" zoomfov="20" zoomafteroutfov="20" zoomin="0"/>
-    <autorotate useanimation="0" nodedelay="4.00" noderandom="0" speed="0.020" startloaded="0" enabled="1" delay="4.00" returntohorizon="0.000" nodefilter=""/>
+    <autorotate useanimation="0" nodedelay="4.00" noderandom="0" speed="0.070" startloaded="0" enabled="1" delay="2.00" returntohorizon="0.000" nodefilter=""/>
     <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01"/>
     <control sensitivity="8" rubberband="0" invertcontrol="1" contextfullscreen="1" lockedwheel="0" speedwheel="1" contextvr="1" lockedkeyboardzoom="0" invertwheel="0" dblclickfullscreen="0" contextprojections="0" simulatemass="1" lockedmouse="0" lockedkeyboard="0" hideabout="1"/>
   </panorama>
@@ -401,7 +401,7 @@
     </hotspots>
     <media/>
     <transition zoomout="0" type="crossdissolve" softedge="0" zoomafterinfov="90" zoomspeed="2" zoomoutpause="1" enabled="0" blendcolor="0x000000" blendtime="1" zoomfov="20" zoomafteroutfov="20" zoomin="0"/>
-    <autorotate useanimation="0" nodedelay="4.00" noderandom="0" speed="0.020" startloaded="0" enabled="1" delay="4.00" returntohorizon="0.000" nodefilter=""/>
+    <autorotate useanimation="0" nodedelay="4.00" noderandom="0" speed="0.070" startloaded="0" enabled="1" delay="2.00" returntohorizon="0.000" nodefilter=""/>
     <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01"/>
     <control sensitivity="8" rubberband="0" invertcontrol="1" contextfullscreen="1" lockedwheel="0" speedwheel="1" contextvr="1" lockedkeyboardzoom="0" invertwheel="0" dblclickfullscreen="0" contextprojections="0" simulatemass="1" lockedmouse="0" lockedkeyboard="0" hideabout="1"/>
   </panorama>
@@ -424,7 +424,7 @@
     </hotspots>
     <media/>
     <transition zoomout="0" type="crossdissolve" softedge="0" zoomafterinfov="90" zoomspeed="2" zoomoutpause="1" enabled="0" blendcolor="0x000000" blendtime="1" zoomfov="20" zoomafteroutfov="20" zoomin="0"/>
-    <autorotate useanimation="0" nodedelay="4.00" noderandom="0" speed="0.020" startloaded="0" enabled="1" delay="4.00" returntohorizon="0.000" nodefilter=""/>
+    <autorotate useanimation="0" nodedelay="4.00" noderandom="0" speed="0.070" startloaded="0" enabled="1" delay="2.00" returntohorizon="0.000" nodefilter=""/>
     <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01"/>
     <control sensitivity="8" rubberband="0" invertcontrol="1" contextfullscreen="1" lockedwheel="0" speedwheel="1" contextvr="1" lockedkeyboardzoom="0" invertwheel="0" dblclickfullscreen="0" contextprojections="0" simulatemass="1" lockedmouse="0" lockedkeyboard="0" hideabout="1"/>
   </panorama>
@@ -445,7 +445,7 @@
     </hotspots>
     <media/>
     <transition zoomout="0" type="crossdissolve" softedge="0" zoomafterinfov="90" zoomspeed="2" zoomoutpause="1" enabled="0" blendcolor="0x000000" blendtime="1" zoomfov="20" zoomafteroutfov="20" zoomin="0"/>
-    <autorotate useanimation="0" nodedelay="4.00" noderandom="0" speed="0.020" startloaded="0" enabled="1" delay="4.00" returntohorizon="0.000" nodefilter=""/>
+    <autorotate useanimation="0" nodedelay="4.00" noderandom="0" speed="0.070" startloaded="0" enabled="1" delay="2.00" returntohorizon="0.000" nodefilter=""/>
     <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01"/>
     <control sensitivity="8" rubberband="0" invertcontrol="1" contextfullscreen="1" lockedwheel="0" speedwheel="1" contextvr="1" lockedkeyboardzoom="0" invertwheel="0" dblclickfullscreen="0" contextprojections="0" simulatemass="1" lockedmouse="0" lockedkeyboard="0" hideabout="1"/>
   </panorama>
