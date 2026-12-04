@@ -1,7 +1,7 @@
 // Garden Gnome Software - Skin
 // Pano2VR 6.1.14/18105
 // Filename: moloko-html-20-C-baner.ggsk
-// Generated 2026-12-04T09:11:57
+// Generated 2026-12-04T09:48:02
 
 function pano2vrSkin(player,base) {
 	player.addVariable('var1', 1, 0);
